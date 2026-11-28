@@ -1,7 +1,11 @@
 # pacman (package mannager)
 
-$ pacman -Syu  
 # update system.
+$ pacman -Syu  
+• -S (Sync). This stands for synchronize. It tells pacman to interact with the remote software repositories (servers) rather than local files on your drive.
+• -y (Refresh). This downloads a fresh copy of the master package database from the servers so your computer knows what new software versions exist.
+• -u (Upgrade). This compares your currently installed software against that newly refreshed database and upgrades any outdated packages.
+(Note: Occasionally, you may see pacman -Syyu with two ys. The second y forces a full re-download of the package database even if your system thinks it is already up to date, which is useful if your local database becomes corrupted or you switch download mirrors.)
 
 $ pacman -S package-name  
 # queries the sync databases.
