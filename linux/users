@@ -1,6 +1,15 @@
-id username   # list user info
+# User info:
+id user_name
 
 GID   # group id - /etc/group is like /etc/passwd
+
+# List all users on a Linux system:
+getent passwd   # For both local and network accounts.
+/etc/passwd     # For local accounts only.
+
+# Show only names:
+cut -d: -f1 /etc/passwd
+
 
 /etc/shadow 	Secure user account information
 /etc/passwd 	User account information - match login name to a corresponding UID
@@ -20,16 +29,21 @@ chown owner.group _filename_    # change owner and group for file_name
 
 useradd -D    # show system default
 
-useradd -m _username_   # create a user
-useradd -m -g users -G wheel,storage,power -s /bin/bash username    # create a user
+# Create a user:
+useradd -m user_name
+  -m, --create-home             create the user's home directory
+
+useradd -m -g users -G wheel,storage,power -s /bin/bash username
   -m create home directory (use /etc/skel as template)
   -g defines the group name
   -G list of supplementary groups which the user is also member
-  -s default login shell
+  -s /bin/bash - login shell
 
-passwd username   # set password
+# Set passwd:
+passwd username
 
-userdel -r username    # remove a user
+# Remove a user:
+userdel -r username
 	-r remove /home/username
 
 usermod -g groupname username   # replace the default group for the user account
@@ -39,6 +53,7 @@ usermod -G groupname username   # add user to more one group
 	-L locks the account
 	-U unlocks the account
 	-p change the password (avoid this, use passwd)
+    -s login shell
   -aG add user to supplementary group(s). use only with the -G option
 
 umask   # shows the default permissions
