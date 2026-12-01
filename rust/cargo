@@ -53,9 +53,13 @@ cargo update
 When you do want to update a crate, Cargo provides another command, update, which will ignore the Cargo.lock file and figure out all the latest versions that fit your specifications in Cargo.toml.
 If that works, Cargo will write those versions to the Cargo.lock file.
 
-# Install a binary:
-$ cargo install binary_name
-# --locked, Cargo reads the Cargo.lock file included by the author instead of calculating new versions from Cargo.toml ranges.
+# List installed binaries:
+cargo install --list
+
+# Install a binary, automatically compiles in release mode. You do not need to pass a --release flag.
+$ cargo install [binary_name]
+
+# Cargo reads the Cargo.lock file included by the author instead of calculating new versions from Cargo.toml ranges.
 $ cargo install --locked binary_name
 
 Install a binary, an app that was publised at crate.io.

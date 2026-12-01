@@ -1,0 +1,6 @@
+# Run example from zed repo
+# list of examples: zed/crates/gpui/examples
+git clone https://github.com/zed-industries/zed.git
+cd zed
+cargo run -p gpui --example hello_world
+cargo run -p gpui --example input

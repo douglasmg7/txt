@@ -1,7 +1,21 @@
+# rustup
+# toolchain is a complete, versioned installation of Rust (such as stable, beta, nightly, or 1.85.0),
+# component is an individual tool or package that lives inside a specific toolchain (such as clippy, rustfmt, or rust-src).
+
+# Link
 https://rust-lang.github.io/rustup/index.html
 
-# Update rust tools (compile and etc...).
+# Set default version
+rustup default <version>
+
+# Update rust tools (compile and etc...):
 rustup update
+
+# Only stable:
+rustup update stable
+
+# Only nightly:
+rustup update nightly
 
 # List toolchains
 rustup toolchain list
@@ -9,23 +23,23 @@ rustup toolchain list
 # Install specific version
 rustup toolchain install <version>
 
-# Set default version
-rustup default <version>
-
 # Uninstall a toolchain
 rustup toolchain uninstall <version>
-
-# Add target for cross-compilation
-rustup target add <target>
 
 # List installed components
 rustup component list
 
-# Add a component
+# Add a component.
+# Installs extra development tools and extensions for your current toolchain.
 rustup component add <component>
 
-# Remove a component
+# Remove a component.
 rustup component remove <component>
 
-#Check which rustc binary is currently in use
+# Check which rustc binary is currently in use:
 rustup which rustc
+
+# Installs pre-compiled Rust standard libraries (rust-std) for cross-compilation:
+rustup target add [target]
+rustup target add wasm32-unknown-unknown
+
