@@ -1,5 +1,6 @@
 ip - Show / manipulate routing, devices, policy routing and tunnels.
 
+ip -br a
 ip a
 ip addr
 ip link
