@@ -1,0 +1,67 @@
+# awk
+# gawk - is the GNU version of the original awk program in Unix.
+# mawk - lighter and fast.
+# awk sees the text lika a spreadsheet.
+# line is a record, each piece is a field.
+# $0 -> whole line, $1 -> first field, $2 -> second field, etc...
+# pattern {action}
+# No pattern, action for each line.
+# No action, print the whole line.
+# Space is the default separator.
+awk 'pattern {action}' file_name
+
+# Define the field separator.
+awk	-F,     # Comma as separator.
+
+# Define the file to read.
+awk -f file_name
+
+	-v var=value Defines a variable and default value used in the gawk program
+	-mf N Specifies the maximum number of fields to process in the data file
+	-mr N Specifies the maximum record size in the data file
+	-W keyword Specifies the compatibility mode or warning level for gawk
+
+# awk data field variables
+$0 - entire line of text.
+$NL - entire line of text.
+$1 - first field
+$2 - second field
+$NF - last field
+NR - Number Record, print the line number, keep the last read line
+&& - and
+|| - or
+BEGIN {} - run once at begin
+END {} - run once at end
+{} - run for each line
+printf - to format, like c programming
+    %s - string
+    $d - whole number
+    -10 - 10 wide, left-align
+    8 - 8 wide, righ-align
+
+# Print the first field for each line:
+gawk '{print $1}' data.txt
+
+# Print each line that pass the test:
+awk '$3 > 1000' data.txt
+
+# Print Number line, first fied and last field for each line where third field is bigger than 90000:
+awk -F, '$3 > 90000 {print NR,$1,$NF}' employee.txt
+
+# Print whole line for each second field equal " Design":
+awk -F, '$2 == " Design" {print $0}' employee.txt
+
+# Print for each line that have esign in the line:
+awk -F, '/esign/ {print NR,$0}' employee.txt
+
+# Print the sum of all third field:
+awk -F, '{sum+=$3} END {print sum}' employee.txt
+
+# Print the mean of $3:
+awk -F, '{sum+=$3} END {print sum/NR}' employee.txt
+
+# Printf:
+awk -F, '{printf "%-20s %2d\n", $1, $3}' employee.txt
+
+echo "My name is Rich" | gawk '{$4="Christine"; print $0}'
+	multiple commands
