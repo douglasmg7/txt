@@ -1,0 +1,21 @@
+# Prompt Customization (PS1)
+
+# See how your current prompt is formatted:
+echo "$PS1"
+
+# Edit PS1 in the end of .bashrc file so the change persists in new sessions. 
+vim ~/.bashrc
+
+# Reload bash config to apply the updated prompt immediately:
+source ~/.bash_logout
+
+# Common PS1 Escape Sequences:
+\u: Current username
+\h / \H: Short hostname / full hostname
+\w / \W: Full current working directory (~ for home) / basename of current directory
+\t / \d: Current time (24-hour HH:MM:SS) / current date (Weekday Month Date)
+\$: Displays # for root and $ for non-root users
+\n: Newline
+
+# Wrap non-printing ANSI escape sequences in \[ and \] so Bash calculates prompt width accurately
+# and does not misalign your cursor or overwrite text during line editing:
