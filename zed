@@ -22,4 +22,8 @@ ctrl-alt-o
 # Search buffer symbol...
 ctrl-shift-o
 
+# Jump to matching bracket.
+ctrl-m
+
+# rustfmt config.
 rustfmt.toml
