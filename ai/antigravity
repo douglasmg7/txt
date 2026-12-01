@@ -1,0 +1,133 @@
+# list available models:
+agy models
+
+# Settings file:
+.gemini/antigravity-cli/settings.json
+
+# Start antigravity:
+cd some_folder
+agy
+
+## Run in sandbox:
+agy --sandbox
+
+# Send a prompt and exit:
+# --print-timeout (default 5 minutes)
+agy -p "review the diff"
+
+# Start with a specific prompt:
+agy -i "review the diff"
+
+# Start with a specific model:
+agy --model=[model_name]
+
+# Continue a conversation:
+agy --conversation=678c4a39-49f9-4e1f-bb34-934dd069648d
+
+# Continue from the last conversation:
+agy -c
+agy --continue
+
+# Start agy with specific project:
+agy --project checkout-revamp
+
+# Start a new project:
+agy --new-project
+
+# Using a specific mode:
+agy --mode=accept-edits
+agy --mode=plan
+agy --mode=auto
+
+# Execution mode:
+https://antigravity.google/docs/cli/modes
+
+# Change execution mode:
+shift-tab
+
+#
+/config 
+    -> Agent Mode
+
+# Change the model:
+/model
+
+# Change permissions:
+/permissions
+
+# Interactive settings panel:
+/config
+
+# Show usage:
+/context
+
+# List ai created artifacts:
+/artifact
+
+# Metion a file in the prompt - use @:
+summarize the @file_name into 3 bullet points
+
+# Logout from antigravity-cli:
+/logout
+
+# Togglo - see what the ai is doing:
+ctrl-o
+
+# Emmit another prompt while ia is processing another, not interfere with current thread:
+# by the way.
+/btw another question.
+
+# Go in planning mode:
+/plan
+
+# Agent manager:
+/agents
+    alt-j   # See agent waiting.
+    ctrl-k  # Aprove pending agent.
+    esc     # Leave pending.
+
+# Task manager - shell execution log:
+/tasks
+
+# MCP - manage Model context Protocol server:
+/mcp
+
+# Hooks - scripts to run at specifics moments:
+/hooks
+
+# Install a plugin:
+agy plugin install web-tookit
+
+# List installed plugins:
+agy plugin list
+
+# Enable/Disable a plugin without remove:
+agy plugin disable docs-writer
+agy plugin enable docs-writer
+
+# Convert gemini plugins into antigravity plugins:
+agy plugin import gemini
+
+# Show proposed changes:
+/diff
+
+# Load previous conversation threads:
+/resume
+
+# Undo to some point before:
+/rewind
+
+# Discard everything and start from begin:
+/clear
+
+# Create a new branch, and keep the original untouched.
+/fork
+
+# Pull another folder in the active workspace:
+/add-dir ../shared-lib
+
+# execute a shell command inside antigravity:
+!ls
+
+# Pass some file into a prompt:
+@src/auth.ts fix the 401 in the login handler
