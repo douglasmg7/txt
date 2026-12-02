@@ -1,0 +1,16 @@
+# uniq - filters out adjacent, duplicate lines in a file:
+uniq ./names.txt
+
+# Options:
+-c, --count -  prefix lines with the number of occurrences.
+-d, --repeated - print only duplicate lines (one per group).
+-D - print all duplicate lines.
+-u, --unique - print only lines that do not repeat.
+-i, --ignore-case - ignore uppercase/lowercase differences when comparing.
+-f N (--skip-fields=N): Skip the first N whitespace-separated fields before comparing.
+-s N (--skip-chars=N): Skip the first N characters before comparing.
+
+# This work!
+# First clean start and end white spaces, sort than insensitve uniq:
+sed 's/^[[:space:]]*//;s/[[:space:]]*$//' names.txt | sort | uniq -i
+
