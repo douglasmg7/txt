@@ -1,0 +1,20 @@
+Alice Johnson, Engineering, 95000
+Bob Smith, Marketing, 72000
+Carol Williams, Finance, 84000
+David Brown, Engineering, 102000
+Eva Davis, Human Resources, 68000
+Frank Miller, Sales, 76000
+Grace Wilson, Product, 98000
+Henry Moore, Engineering, 110000
+Ivy Taylor, Design, 81000
+Jack Anderson, Operations, 74000
+Karen Thomas, Finance, 89000
+Liam Jackson, Sales, 79000
+Mia White, Marketing, 75000
+Noah Harris, Engineering, 93000
+Olivia Martin, Human Resources, 71000
+Paul Thompson, Product, 105000
+Quinn Garcia, Design, 83000
+Rachel Martinez, Operations, 77000
+Samuel Robinson, Finance, 91000
+Tina Clark, Engineering, 99000

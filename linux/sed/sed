@@ -1,0 +1,68 @@
+# sed - command line editor
+
+# sed options script file
+-e for each command
+-f scrip file
+-n dosen't produce output for each command, use the print command to generate output
+
+# Subistitution:
+echo "Test number one" | sed 's/one/two/'
+Test number two
+
+# Using two commanda:
+echo "The dog have brow eyes." | sed 's/brow/green/; s/dog/cat/'
+echo "The dog have brow eyes." | sed -e 's/brow/green/; s/dog/cat/'
+echo "The dog have brow eyes." | sed -e 's/brow/green/' -e 's/dog/cat/'
+The cat have green eyes.    # Same result for all above.
+
+# Using a file script.
+sed -f [script-file] [input-file]
+sed -f dot_to_cat.sed the_dot.txt
+
+# Usage:
+# sed '/pattern/{s/patter/replace/g}' file.txt
+# First occur for all line.
+sed '/dog/{s/dog/cat/}' dogs.txt
+# All occurs for all line
+sed '/dog/{s/dog/cat/g}' dogs.txt
+
+# Print only modified - lines with systemd change nologin for zsh:
+sed -n '/systemd/{s/nologin/zsh/p}' /etc/passwd
+sed -n '/systemd/s/nologin/zsh/p' /etc/passwd
+
+# Can use '/', ':' or ';':
+sed '/dog/{s/dog/cat/g}' dogs.txt
+sed '/dog/{s:dog:cat:g}' dogs.txt
+sed '/dog/{s;dog;cat;g}' dogs.txt
+
+# Only the second occurrance for each line:
+sed '/dog/{s/dog/cat/2}' dogs.txt
+# All occurrance for each line:
+sed '/dog/{s/dog/cat/g}' dogs.txt
+# Only the first occurrance for each line:
+sed '/dog/{s/dog/cat/}' dogs.txt
+sed '/dog/{s/dog/cat/1}' dogs.txt
+
+# Print the last line:
+sed -n '$p' dogs.txt
+
+# Print range of lines:
+sed -n '8,15p' /etc/passwd
+
+# Subistitution from first pattern until last pattern:
+sed '/coredump/, /oom/ s/systemd/su/' /etc/passwd
+
+# ! - Negate regular expression.
+# Change only lines that not match the pattern:
+sed '/systemd/!s/nologin/YES/' /etc/passwd
+
+# Quit after line 5:
+sed 5q /etc/passwd
+
+echo Tolstoy is worldly | sed 's/Tolstoy/Camus/'
+Camus is worldly
+
+echo Tolstoy is worldly | sed 's/T.*y/Camus/'
+Camus
+
+
