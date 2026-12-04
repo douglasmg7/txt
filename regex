@@ -1,89 +1,103 @@
+# js regex:
 var test = 'arrrrrr';
 console.log(test);
 console.log(test.match(/ar+$/));	// Sring.match(regex);
 
 console.log(/qwe/.test('asqwedf'));
 
+# Using regex:
 /345/
-asd345gfg
-23456
+# Match 'asd345gfg', '23456'
 
 /345 | 123/
-or
+# Match '345', '123'
 
 ar+
-one or more r
+# Match 'ar', 'arrr'
+# No match 'a'
 
 [a-z]
-character set
-represent only one character
+# Character set
+# Represent only one character.
 
 [a-z]+
-several characters
+# Match one or more characters.
 
-\d	Any digit character
-\w	An alphanumeric character (“word character”)
-\s	Any whitespace character (space, tab, newline, and similar)
-\D	A character that is not a digit
-\W	A nonalphanumeric character
-\S	A nonwhitespace character
-.	Any character except for newline
+\w	
+# Letter, digit and '_' 
+# Match [a-zA-Z0-9_]
 
-[.] inside character set, lost the mean. It just a point
+\W	
+# Mathc any character except letter, digit and _
+
+\d	
+# Match 0-9
+
+\D	
+# Match any character except 0-9
+
+\s	
+# Match white space character (space, tab break line).
+
+\S	
+# Match any character except white space character (space, tab break line).
+
+.	
+# Match any character except newline.
+
+[.] 
+# Inside character set the '.' lost the meaning of '.', it just a point
 
 /
-modifier
+# At the end, is a modifier.
 
 /i
-insensitive case modifier
+# Insensitive case modifier.
+[a-z]/i
+# Match on character lower or upper case.
 
 /g
-global modifier, keep look on all document
-not stopping when find the first occurency
+# Global modifier, keep look on all document, not stopping when find the first occurency.
 
 /m
-multiline modifier
-make ^  anchors to begin of line
-make $  anchors to end of line
+# Multiline modifier.
+# Make ^  anchors to begin of line.
+# Make $  anchors to end of line.
 
-[a-z]/i
-match on character lower or upper case
 
 [A-Z\s]
-upper case and white space
+# Match upper case and white space.
 
 [0-9a-z]
-characters and numbers
-
-\w
-word metacharacter
-same than [a-zA-Z0-9_]
+# Match characters and numbers.
 
 \.
-match .
+# Match '.' character.
 
 \+
-match +
+# Match '+' character.
 
 ?
-make proceeding pattern optional
+# Make proceeding pattern optional.
 
 \?
-match ?
+# Match '?' character.
 
 ()
-group
+# Group.
 (com | net | org | edu)
 
 ^
-start
+# Match the line start.
 
 $
-end
+# Match the line end.
 
-\b
-boundary metacharater
-whole words only
+\b Boundary character
+\bcat (match 'catapult' but not 'concatenate')
+
+\B no boundary character
+\Biss\B (match 'mississippi' but not 'issue')
 
 [^]
 ^ mean "not" when placed within a character set
@@ -91,49 +105,40 @@ whole words only
 \d
 digit character (number)
 
-[^\d]
-\D
-
-[^\s]
-\S
-
-[^\w]
-W
+# Negate.
+[^\d]   # Match \D
 
 {}
-interval expressions
-[a-z]{2}
-match two words
-[a-z]{1,3}
-match one or tree times
+# Interval expressions
+[a-z]{2}    # Match two times.
+[a-z]{1,3}  # Match one or tree times.
 
-{0,1}
-same as ?
+{0,1}   # Same as ?
 
-{0,}
-same as *
+{0,}    # Same as *
 
-{1,}
-same as + 
+{1,}    # Same as + 
 
 ?:
 non-capturing group
 
+\<	
+# Match the empty string at the beginning of word.
 
+\>	
+# Match the empty string at the end of word.
 
+.   # Matches any single character.
 
+{N}     # The preceding item is matched exactly N times.
 
-.	Matches any single character.
-?	The preceding item is optional and will be matched, at most, once.
-*	The preceding item will be matched zero or more times.
-+	The preceding item will be matched one or more times.
-{N}	The preceding item is matched exactly N times.
-{N,}	The preceding item is matched N or more times.
-{N,M}	The preceding item is matched at least N times, but not more than M times.
--	represents the range if it's not first or last in a list or the ending point of a range in a list.
-^	Matches the empty string at the beginning of a line; also represents the characters not in the range of a list.
-$	Matches the empty string at the end of a line.
-\b	Matches the empty string at the edge of a word.
-\B	Matches the empty string provided it's not at the edge of a word.
-\<	Match the empty string at the beginning of word.
-\>	Match the empty string at the end of word.
+{N,}    # The preceding item is matched N or more times.
+
+{N,M}   # The preceding item is matched at least N times, but not more than M times.
+
+-   # Represents the range if it's not first or last in a list or the ending point of a range in a list.
+
+\b  # Matches the empty string at the edge of a word.
+
+\B  # Matches the empty string provided it's not at the edge of a word.
+
