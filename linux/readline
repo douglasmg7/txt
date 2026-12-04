@@ -1,0 +1,44 @@
+# Edit mode to emacs.
+set -o emacs
+
+# Edit mode to vi.
+set -o vi
+
+# Edit using default editor:
+ctrl-x, ctrl-e
+
+# Cursor Movement:
+ctrl-a	# Move to the start of the line.
+ctrl-e	# Move to the end of the line.
+
+alt-b   # Move back one word.
+alt-f   # Move forward one word.
+
+ctrl-b  # Move one character back.
+ctrl-f  # Move one character forward.
+
+# Cutting & Pasting (Killing & Yanking):
+# Text deleted with Ctrl or alt shortcuts is saved to Readline's internal clipboard ("kill ring") so you can paste it back.
+ctrl-u  # Cut from cursor to the start of the line
+ctrl-k  # Cut from cursor to the end of the line
+ctrl-w  # Cut the word before the cursor (separated by spaces)
+alt-d   # Cut the word after the cursor
+alt-backspace   # Cut the word before the cursor (stops at punctuation/slashes)
+ctrl-y  # Paste (yank) the most recently cut text
+alt-y   # Cycle through earlier cut text (use immediately after ctr)
+
+# Editing & Case Formatting
+ctrl-_  # Undo the last edit
+ctrl-t  # Swap (transpose) the character before the cursor with the one under it
+alt-t   # Swap the word before the cursor with the word under/after it
+alt-u   # Uppercase from cursor to end of word
+alt-l   # Lowercase from cursor to end of word
+alt-c   # Capitalize the character under the cursor and move to end of word
+
+# Command History & Screen
+ctrl-r	# Reverse-search command history (press ctrl-R again to cycle matches)
+ctrl-g	# Cancel history search and return to your current prompt
+ctrl-p  # Previous command in history (same as Up/Down arrows)
+ctrl-n	# Next command in history (same as Up/Down arrows)
+alt-.	# Insert the last argument of the previous command
+ctrl-l	# Clear the screen (keeps your current command line intact)
