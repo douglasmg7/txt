@@ -1,0 +1,16 @@
+# bat - a cat clone with syntax highlighting and Git integration.
+
+# No format and number lines:
+bat -p file_name
+
+# No paging:
+bat -pp
+
+# Show no-printable characters:
+bat -A file_name
+
+# Only show lines that have added/removed/modified with respect to the Git index.
+bat -d file_name
+
+# Only numbers lines, no decorations:
+bat -n file_name
