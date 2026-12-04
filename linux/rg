@@ -1,0 +1,7 @@
+# rg - Recursively search.
+
+# Insensitive search:
+-i
+
+# Search in compressed files:
+-z
