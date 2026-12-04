@@ -48,7 +48,8 @@ ar+
 [.] 
 # Inside character set the '.' lost the meaning of '.', it just a point
 
-/
+/   
+# Literal flag.
 # At the end, is a modifier.
 
 /i
@@ -61,9 +62,30 @@ ar+
 
 /m
 # Multiline modifier.
-# Make ^  anchors to begin of line.
-# Make $  anchors to end of line.
+# Make ^ anchors to begin of line not only ai begin of text.
+# Make $ anchors to end of line not only at end of text.
 
+(?i)
+# Inline flag.
+# Insensitive case modifier.
+(?i)cat
+# Match 'cat', 'CAT', 'cAt'
+
+(?m)
+# Switches on multiline mode for ^ and $.
+
+(?im)
+# Switches on multiline mode and insensitive.
+
+(?s)
+# '.' Matches single character and newline too.
+
+(?=)
+# Positive lookahead.
+\d+(?=PM)   # Match '32PM', not '32A'.
+
+# Negative lookahead.
+\d+(?!=PM)   # Match '32A', not '32PM'.
 
 [A-Z\s]
 # Match upper case and white space.
@@ -86,6 +108,14 @@ ar+
 ()
 # Group.
 (com | net | org | edu)
+
+# Reference groups:
+\1  # First group.
+\2  # Second group.
+(apa)-(bap)-\2-\1   # Same than 'apa-bap-bap-apa'
+
+# No non-capturing group:
+(?:apa)
 
 ^
 # Match the line start.
@@ -119,16 +149,14 @@ digit character (number)
 
 {1,}    # Same as + 
 
-?:
-non-capturing group
-
 \<	
 # Match the empty string at the beginning of word.
 
 \>	
 # Match the empty string at the end of word.
 
-.   # Matches any single character.
+.   # Matches any single character except a newline.
+(?s).    # Matches any single character.
 
 {N}     # The preceding item is matched exactly N times.
 
