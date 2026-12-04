@@ -1,38 +1,53 @@
+# Movement
 zoxide
+cd
+
+# File explorer
 yazi
-rg -i
-rg -e
-rg --glob
-fd
-tldr
-fzf
-<C-R>
-bat -p
 tree
 
-# audio, sound, volume
+# Finder 
+fd
+fzf
+ctrl-r
+
+# Regex
+grep
+rg
+
+# Helper
+tldr
+
+# Viwer
+bat
+more 
+less
+
+# Concat
+cat
+
+# Multimedia
 wiremix
 
-# a modern replacement for `ls` (List directory contents).  
-# note: `exa` is no longer maintained. Use `eza` instead.
-exa
+# Directory
+ls
+exa # no more maintained, use 'eza' instead.
+eza
 
+# code
 entr
 echo hello_world.py | entr python hello_world.py
 
-# set bash vi mode
-> set -o vi
-
+# shell
+bash
 fish
 zsh
-
-nvim <(curl https://google.com)
-uberzugpp
+csh
 
 # wifi
 impala
 
-# disk usage
+# disk
 du -sh  # Current dir
 du <dir_name> -sh
 df -h   # System
@@ -42,18 +57,19 @@ lsblk   # Mountain disk
 
 # web
 httpie - written in python.
-    http, https
-xh - similar to httpie but written in rust.
+# http, https for call httpie.
+xh # httpie clone written in rust.
 
-# compare files and directories.
+# diff
 meld
 difft
 
-### print file name with complete path
+# print file name with complete path
 realpath file
 
 # multiplex
 herdr
+tmux
 
 # markdown viwer
 md-tui
@@ -62,3 +78,4 @@ https://markdownviewer.org/
 
 # pdf
 evince
+mupdf
