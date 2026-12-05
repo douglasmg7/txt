@@ -1,3 +1,4 @@
+# Linux
 ctr + alt + f1
 	login tty1 (virtual terminal)
 
@@ -501,22 +502,9 @@ ping -c 3 -W 1 1.1.1.1
 -c count
 -W timeout
 
-head -3 file_name | tail -1
-select the 3th line
-head -3  	# print tree first lines
-tail -1		# print one end line
-
-tail -f file_name
-update, good to view log files
-
 colrm 100
 show the first 100 column for each line
 
-cut -f1 -d: file_name
-	f1	fild to extract
-	-d	delimiter
-cut -c44-50
-	print 44 column to 50
 cut -c44-
 	print 44 column to end
 
@@ -817,3 +805,28 @@ export EDITOR=vim
 # Asterisk "*" at end of file, file is executable.
 # Vertical bar "|" at end of file, file is a FIFO.
 # sign "@" at end of file, file is a symbolic link.
+
+# Show file associated with a terminal:
+tty
+
+# Send a message to a terminal by writing to his associated file:
+echo "Hello" > /dev/pts/30
+
+# Every running process gets its own folder by PID:
+/proc/1234/
+
+# Other process:
+/proc/cpuinfo
+/proc/meminfo
+/proc/uptime
+
+# Some tools just read info from /proc/
+ps, top, free
+
+# FD - File Descriptor:
+# /proc/1/fd/
+# A number that point to opened file.
+# Every program starts with tree FD:
+0 - stdin, usually the keyboard
+1 - stdout, usally the screen
+2 - stderr, usally the screen

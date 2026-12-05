@@ -1,0 +1,10 @@
+# head
+
+# Print the first 10 lines:
+head file_name
+
+# Print the tree first lines:
+head -3 file_name
+
+# Print only the third line:
+head -3 | tail -1 file_name

@@ -1,0 +1,10 @@
+# tail
+
+# Print last 10 lines:
+tail file_name
+
+# Print last 3 lines:
+tail -3 file_name
+
+# Keep updating:
+tail -f
