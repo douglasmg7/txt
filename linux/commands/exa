@@ -1,0 +1,19 @@
+exa - build in rust
+
+# Show git status for each file:
+exa --git -l
+
+# List with tree:
+exa --git --tree --level=2 -l
+
+# Hide ignored fils:
+exa --git --tree --level=2 -l --git-repos
+
+# Keep the color:
+exa --color=always > lisint.txt
+
+# One entry per line:
+eza -1
+
+# Color-scale
+exa -l --color-scale=all
