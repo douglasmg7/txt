@@ -3,6 +3,7 @@ zoxide
 cd
 
 # File explorer
+pcmanfm
 yazi
 tree
 
@@ -34,20 +35,25 @@ ls
 exa # no more maintained, use 'eza' instead.
 eza
 
-# code
+# Code
 entr
 echo hello_world.py | entr python hello_world.py
 
-# shell
+# Shell
 bash
+
+
+# Study again
+fzf
 fish
 zsh
 csh
+brush
 
-# wifi
+# Wifi
 impala
 
-# disk
+# Disk
 du -sh  # Current dir
 du <dir_name> -sh
 df -h   # System
@@ -55,29 +61,61 @@ ncdu    # Current dir by dir
 duf     # System
 lsblk   # Mountain disk
 
-# web
+# Web
 httpie - written in python.
 # http, https for call httpie.
 xh # httpie clone written in rust.
 
-# diff
+# Diff
 meld
 difft
 
-# print file name with complete path
+# Print file name with complete path
 realpath file
 
-# multiplex
+# Multiplex
 herdr
 tmux
 
-# markdown viwer
+# Markdown viwer
+leaf
 md-tui
+mdfried
 https://markdownlivepreview.com/
 https://markdownviewer.org/
 
-# pdf
+# Pdf
 evince
 mupdf
 
+# Alias
+am
+am-tui
+https://amoxide.rs/
+https://d34dl0ck.me/amoxide-composable-context-aware-shell-aliases/index.html
+
+# Redirection
 tee
+
+# Color
+Material
+cargo install material --locked --features=cli
+
+# Git
+lazygit
+ghgrab
+https://github.com/abhixdd/ghgrab#installation
+
+# rsync (Remote Sync) is a fast, versatile Linux command-line utility for copying and synchronizing files and directories locally or over a network.
+#  Unlike standard copy commands (cp or scp), rsync uses a delta-transfer algorithm that only sends the changed blocks of files, making it ideal for incremental backups and server migrations.
+lazyrsync
+https://lazyrsync.westpoint.io/
+
+# todo
+tuxedo
+https://github.com/webstonehq/tuxedo#install
+
+# Music
+kew
+
+
