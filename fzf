@@ -24,3 +24,15 @@ unset **<TAB>
 export **<TAB>
 unalias **<TAB>
 
+# Down in the list:
+ctl-j
+
+# Up in the list:
+ctrl-k
+
+# Show a popup window to select - must be inside tmux:
+seq 20 | fzf --popup center
+
+# Exact match:
+'grep'
+
