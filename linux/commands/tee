@@ -1,0 +1,25 @@
+# tee - reads from standard input and writes to both standard output (the terminal screen) and one or more files simultaneously.
+
+# Save and display.
+ls -l | tee output.txt
+
+# Append to a file.
+ls -l | tee -a output.txt
+
+# Write to multiple files and show it on screen.
+df -h | tee file1.txt file2.txt
+
+# Redirects standard error (stderr) to standard output (stdout) so both are saved and shown.
+script.sh 2>&1 | tee log.txt	
+
+# Write to root files.	
+echo "text" | sudo tee -a /etc/file.conf
+
+# Suppress screen output.
+# Writes to the file (useful with sudo tee) without cluttering the terminal.
+command | tee file.txt > /dev/null	
+
+# Continue a pipeline.
+# Saves the full list to files.txt while passing the stream forward to grep.
+ls | tee files.txt | grep ".py"
+
