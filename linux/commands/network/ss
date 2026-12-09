@@ -1,0 +1,18 @@
+# ss (socket statistics)
+# Displays information about active network sockets and connections.
+# It is the modern, faster replacement for the older netstat command, reading socket data directly from the Linux kernel over Netlink. 
+
+# List TCP sockets.
+ss -t
+
+# List UDP sockets.
+ss -u
+
+# Show only listening sockets.
+ss -l
+
+# Show listening TCP and UDP sockets with process details and numeric addresses/ports.
+ss -tulpn
+
+# Display a summary of socket counts by type and state. 
+ss -s
