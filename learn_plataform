@@ -1,0 +1,50 @@
+# Virtual Linux Environment running in the browser:
+
+# Run client-side Linux environments inside a web browser tab using WebAssembly
+# LinuxOnTab (specifically in its 2.0 release) compiles the real Linux 6.1 kernel directly to WebAssembly
+# Fully open-source stack with a real Linux kernel, faster native Wasm execution, and built-in TCP-over-WebSocket networking
+https://linuxontab.com/
+https://linuxontab.com/shell/
+
+# Run client-side Linux environments inside a web browser tab using WebAssembly
+# WebVM uses an x86-to-WebAssembly JIT compiler to run unmodified x86 Linux binaries over an emulated syscall layer
+https://webvm.io/
+
+# RISC-V64 (via TinyEMU)
+https://microterm.dev/
+
+
+https://linuxlab-hybrid.netlify.app/index-v86.html
+
+https://developer.stackblitz.com/guides/user-guide/what-is-stackblitz
+
+https://unkernel.dev/
+
+https://bellard.org/jslinux/
+
+https://webminal.org/
+
+https://browserpod.io
+https://browserpod.io/docs/guides/run-programs-in-a-pod
+
+Axum + Bollard (Docker)
+
+https://bashkit.sh/playground/
+
+
+# Editor online:
+https://codemirror.net/
+Monaco Editor
+
+# Container Orchestration:
+https://docs.rs/bollard/latest/bollard/
+
+# brush:
+https://brush.sh/
+
+
+
+https://github.com/coder/ghostty-web
+
+# Nice interface for terminal:
+https://github.com/whyisdifficult/jiratui
