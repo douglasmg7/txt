@@ -8,17 +8,27 @@
 -c  count number of lines that match
 -e  specify more than one matching pattern
 -w  exactly match word surround by non-word constituent character
--A  number of lines after
--B  number of lines befor
+-A  show number of lines after
+-B  show number of lines befor
+-C  show number of lines after and befor
 -r  recursive
+-R, recursive, but follow all symlinks
+-L, print only names of FILEs with no selected lines
+-l, print only names of FILEs with selected lines
+-E, --extended-regexp     PATTERNS are extended regular expressions
+-F, --fixed-strings       PATTERNS are strings
+-G, --basic-regexp        PATTERNS are basic regular expressions
+-P, --perl-regexp         PATTERNS are Perl regular expressions
+-e, --regexp=PATTERNS     use PATTERNS for matching
+-f, --file=FILE           take PATTERNS from FILE
+-x, --line-regexp         match only whole lines
+-- color    Show colors
 
 # Show only lines that is not a comment:
 grep -v '#' file_name
 
-grep -R Arctic /home
-grep -Rl Arctic /home
+# Searches all files in a directory.
 grep -r /etc -e artic
-  Searches all files in a directory.
 
 # Search through those files which have .c or .h extensions.
 grep --include=\*.{c,h} -rnw '/path/to/somewhere/' -e "pattern"
@@ -39,3 +49,13 @@ egrep - offshoot of grep
 
 # Specify matching patterns as a list of fi xed-string values, separated by newline characters
 fgrep - offshoot of grep
+
+# Using regex:
+grep -e "^error" example.log
+
+# Using pipe:
+history | grep apt
+history | grep "^.499[12]"
+
+# With color and do not the self process:
+ps -au | grep --color [n]vim
