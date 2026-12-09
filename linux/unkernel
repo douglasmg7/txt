@@ -1,0 +1,5 @@
+# unkernel
+
+# Run from the command line using nodejs:
+npx unkernel --cpus 4
+
