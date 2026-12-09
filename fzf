@@ -1,8 +1,8 @@
 # runs $FZF_CTRL_T_COMMAND to get a list of files and directories
-CTRL-T 
+ctrl-t 
 
 # runs $FZF_ALT_C_COMMAND to get a list of directories
-ALT-C 
+alt-c 
 
 # runs fzf_compgen_path() with the prefix (~/) as the first argument
 vim ~/**<tab> 
