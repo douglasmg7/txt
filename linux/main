@@ -448,14 +448,14 @@ history
 	-a force the history command to be writen, before exit the shell
 	-n force the .bash_history to be read
 
+# show last 8 commands:
 history 8
-	show last 8 commands
 
+# Re-use history command 1234:
 !1234
-	re-use history command 1234
 
+# Re-use the last command
 !!
-	re-use the last command
 
 !?cl
 	look history for command with cl
@@ -848,3 +848,8 @@ ps, top, free
 /usr/local/bin	All users	Custom or manually compiled apps safe from OS updates	Custom scripts, manual builds
 /usr/local/sbin	System admins (root)	Custom or manually compiled admin tools safe from OS updates	Local admin scripts, custom tools
 
+# Check if need reboot to use the new kernel:
+ls /var/run/reboot-required
+
+# List last 5 logins:
+last -5
