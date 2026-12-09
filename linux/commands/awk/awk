@@ -71,3 +71,7 @@ awk -F, '{total[$2]+=$3} END{for(d in total) printf "%-16s %10d\n", d, total[d]}
 
 # Multiple commands:
 echo "My name is Rich" | gawk '{$4="Christine"; print $0}'
+
+# Print fields by line and separate each processed line by blanket line.
+# Print env $PATH by line:
+$PATH | awk -F: '{for (i=1; i<NF; i++) print $i; print""}'
