@@ -1,0 +1,4 @@
+# diff - show difference between files.
+
+# Show diff in unified mode, like git diff.
+diff -u file_a file_b
