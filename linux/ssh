@@ -1,0 +1,53 @@
+# ssh - Security Shell Client.
+# sshd - Server.
+# Usally port 22.
+
+# Can use a password or a SSH Key (my-key.pen, more security).
+# The private key stay on the client and the public on the server.
+
+# Host in this example is the IP address or domain name that you are trying to connect to.
+# Assumes that your username on the remote system is the same as your username on your local system.
+ssh host
+
+# With user:
+ssh user@host
+
+# With port:
+ssh user@host -p 3022
+
+# With .pen key:
+ssh -i file_name.pen user@host -p 3022
+
+# Change sshd port:
+/etc/ssh/sshd_config
+  Port 22
+systemctl stop sshd
+systemctl start sshd
+
+# Config hosts:
+/etc/.ssh/Config
+Host myserver
+    HostName 203.0.113.25
+    User helix
+    IdentityFile ~/some_dir/my-key.pem
+    IdentitiesOnly yes
+
+ssh myserver
+
+# Copy file from remote server:
+scp douglasmg7@vps10092.publiccloud.com.br:/home/douglasmg7/zunka/file_name file_name
+
+# Copy db-export dir:
+scp -r douglasmg7@vps10092.publiccloud.com.br:/home/douglasmg7/zunka/dump .
+
+# Copy a dir from remote server to local using scp tool:
+scp -r -P 3022 192.168.1.100:~/code/zunka/dist/img .
+
+# Port forwarding
+# SSH Tunnels
+# flask server running on server -> http://127.0.0.1:5000.
+# Client use port 3000, server use port 22:
+ssh -L 3000:localhost:5000 myserver
+# Open web on client to see the server:
+localhost:3000
+
