@@ -390,6 +390,13 @@ uname -p
 to know the architecture type of processor
 Classic Shell Script - 9
 
+# Check the kernel:
+uname -a
+# Linux citrus 7.3.7-arch1-1 #1 SMP PREEMPT_DYNAMIC Fri, 04 Dec 2026 16:41:30 +0000 x86_64 GNU/Linux
+
+# Check OS release:
+cat /etc/os-release
+
 touch file.txt
 change timestamps file, if not exist create the file
 
@@ -830,3 +837,14 @@ ps, top, free
 0 - stdin, usually the keyboard
 1 - stdout, usally the screen
 2 - stderr, usally the screen
+
+
+
+# Directory	Target Audience	Purpose & Management	Example Commands
+/bin	All users	Essential tools needed to boot and repair the system	ls, cp, mv, rm, bash
+/sbin	System admins (root)	Essential system tools needed to boot, mount, and recover	fdisk, fsck, mount, reboot
+/usr/bin	All users	Standard user applications managed by the OS package manager	git, python3, vim, curl
+/usr/sbin	System admins (root)	Non-essential admin tools and server daemons managed by the OS	useradd, sshd, nginx, cron
+/usr/local/bin	All users	Custom or manually compiled apps safe from OS updates	Custom scripts, manual builds
+/usr/local/sbin	System admins (root)	Custom or manually compiled admin tools safe from OS updates	Local admin scripts, custom tools
+
