@@ -1,5 +1,38 @@
 # unkernel
+https://github.com/pithings/unkernel
+
+# Run without install:
+npx unkernel
+
+# Install in the system:
+sudo npm i -g unkernel
 
 # Run from the command line using nodejs:
-npx unkernel --cpus 4
+unkernel --cpus 4
 
+# Changes persist on a /data disk, created on first use.
+# Persist data, created on the directoire it was called:
+unkernel --data my-data.img
+
+unkernel --distro debian                 # Debian 13 instead (about 78 MB, downloaded once)
+unkernel --distro none                   # no distro: the base shell (busybox)
+unkernel --data my-data.img              # changes persist on a /data disk, created on first use
+unkernel --display --sound               # a framebuffer and a sound card
+unkernel --mem 1024 --no-net             # more memory, no network
+unkernel --mount .:/work                 # this directory at /work in the guest (:ro for read-only)
+unkernel --mount ./temp:/work            # map ./temp in the host to /work in the guest
+unkernel --forward 8000:80               # host 127.0.0.1:8000 to port 80 in the guest
+unkernel --timeout 60 --input '{8}uname -a\n{2}poweroff\n'   # scripted: wait, type, wait, type
+unkernel --help                          # everything else
+
+# Example of several options:
+unkernel --cpus 2 --data my-data.img --mount ./temp:/work
+
+# The 
+# The distro images are not in the package. 
+# On Node, fetchDistro("alpine") (or "debian") downloads one once from the GitHub release of the package's version.
+# Checks it against the release's distros.json:
+~/.cache/unkernel
+
+# In the browser, host the image yourself (it is read lazily with range requests) and pass its URL:
+const vm = await createKernel({ distro: "/distros/alpine.erofs" });
