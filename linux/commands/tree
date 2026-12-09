@@ -1,0 +1,10 @@
+# tree - list file system struct
+tree 
+
+# Options
+-d  List directories only.
+-l  Follow symbolic links like directories.
+-a  All files are listed.
+-L  Descend only level directories deep. 
+-f  Print the full path prefix for each file.
+
