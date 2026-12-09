@@ -118,4 +118,8 @@ https://github.com/webstonehq/tuxedo#install
 # Music
 kew
 
+# firewall
+ufw
 
+# increment
+seq
