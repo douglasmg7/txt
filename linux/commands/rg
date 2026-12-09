@@ -5,3 +5,6 @@
 
 # Search in compressed files:
 -z
+
+# Max depth:
+rg --max-depth 2 "pattern"
