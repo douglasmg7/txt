@@ -8,3 +8,19 @@ $ ncu
 
 $ ncu -u
 # Upgrade a project's package file.
+
+
+# Check outdated packages:
+npm outdated -g --depth=0
+
+# Update all global packages:
+npm update -g
+
+# Update a single package:
+npm update -g <package-name>
+
+# Force a major version upgrade:
+npm install -g <package-name>@latest
+
+# Update npm itself: 
+npm install -g npm@latest
