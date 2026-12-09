@@ -1,0 +1,11 @@
+# fd - A program to find entries in your filesystem with regex and glob based matching.
+
+# By default, fd respects gitignore rules, ignores hidden directories, and uses smart case (only case sensitive if the pattern contains an uppercase character).
+
+# You can use '' or . as the search pattern to match all files.
+
+# Options:
+    -d --max-depth
+
+# Search for hidden files too, max depth of 2 for .pub files:
+fd -H -d 2 '\.pub$'
