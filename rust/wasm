@@ -1,0 +1,6 @@
+# Add target:
+rustup target add wasm32-unknown-unknown
+
+# Install wasm-pack
+cargo Install wasm-pack
+
