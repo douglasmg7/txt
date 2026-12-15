@@ -6,7 +6,8 @@ zoxide query -ls
 
 # Commands
 z
-zi
+z dir1 dir2
+zi rust <tab>
 cd <tab>
 
 # Edit database.

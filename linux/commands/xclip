@@ -1,25 +1,25 @@
 # xclip - command line interface to X selections (clipboard).
 
 # install
-$ sudo apt-get xclip
+sudo pacman -S xclip
 
-$ uptime | xclip
+uptime | xclip
 # Copy your uptime into the selection for pasting.
 # Use middle button to paste.
 
 # Copy a file content to default buffer.
-$ xclip file_name
+xclip file_name
 
 # Copy a file content to default buffer.
-$ xclip -sel clip file_name
+xclip -sel clip file_name
 
-$ xclip -o -sel clip > webpage.txt
+xclip -o -sel clip > webpage.txt
 # Save some text you have Edit | Copied in a web browser.
 
-$ firefox 'xclip -o'
+firefox 'xclip -o'
 # Opena a url.
 
-$ xclip -o | xclip -sel clip
+xclip -o | xclip -sel clip
 # Copy from primary to clipboard.
 
 :!xclip -f

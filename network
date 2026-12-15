@@ -1,3 +1,7 @@
 LAN - Local Area Network
 
 WAN - Wide Area Network
+
+• Server Path: socket() → bind() → listen() → accept() → read() / write() → close()
+• Client Path: socket() → connect() → write() / read() → close()
+

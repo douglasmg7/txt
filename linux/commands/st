@@ -1,0 +1,39 @@
+# st
+
+#---- Clipboard & Selection ----
+
+# Copy selected text to the clipboard
+Ctrl-Shift-C
+
+# Paste from the clipboard
+Ctrl-Shift-V
+
+# Paste from primary selection (middle-click buffer)
+Ctrl-Shift-Y
+
+
+#---- Font Zoom ----
+
+# Increase font size
+Ctrl-Shift-Page Up
+
+# Decrease font size
+Ctrl-Shift-Page Down
+
+# Reset font size to default
+Ctrl-Shift-Home
+
+
+#---- Printing & Serial ----
+
+# Toggle printing output to iofile
+Ctrl-Print Screen
+
+# Print full screen to iofile
+Shift-Print Screen
+
+# Print current selection to iofile
+Print Screen
+
+# Send a serial line break (Break)
+Ctrl-Pause

@@ -12,4 +12,5 @@ $ du -shc *
 # -a --all
 # --max-depth=1
 
-
+# Sorted by size
+du -sh * | sort -h

@@ -1,49 +1,61 @@
-shift+alt+enter
-  Terminal
+# Spawn terminal:
+shift-mod-enter
 
-alt+p
-  Dmenu
+# Open dmenu:
+mod-p
 
-alt+j
-alt+k
-  Move to another window.
+# Move to another window:
+mod-j
+mod-k
 
-alt+num
-  Focus on another tag.
+# Swap windows:
+mod-enter
 
-alt+shit+num
-  Move window to another tag.
+# Change width size:
+mod-h
+mod-l
 
-alt+i
-alt+d
-  Move window to master or stack.
+# Focus on another tag:
+mod-num
 
-alt+shift+c
-  kill a window.
+# Move window to another tag:
+mod-shit-num
 
-alt+t
-  Tiled mode.
+# Move window to master or stack:
+mod-i
+mod-d
 
-alt+f
-  Float mode.
+# kill a window:
+mod-shift-c
 
-alt+m
-  Monocle mode.
+# Tiled mode:
+mod-t
 
-alt+shift-space
-alt+middle-mouse-button
-  Toggle float mode.
+# Float mode:
+mod-f
 
-alt+right-mouse-button
-  Resize the window.
+# Monocle mode:
+mod-m
 
-alt+left-mouse-button
-  Move the window.
+# Toggle float mode:
+mod-shift-space
+mod-mmb
 
-alt+shift+q
-  Quit dwm cleanly.
+# Set layout:
+mod-space
+
+# Resize the window:
+mod-rmb
+
+# Move the window:
+mod-lmb
+
+# Quit dwm cleanly:
+mod-shift-q
 
 # Change window to other monitor.
-alt+shift+>
-alt+shift+<
+mod-shift->
+mod-shift-<
   
+# Toggle bar:
+mod-b

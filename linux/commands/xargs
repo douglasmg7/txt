@@ -1,16 +1,78 @@
 # Building an execution pipeline from standard input.
 
-# Create three files.
-$ echo 'one two three' | xargs mkdir
+# -n N	Máximo de N argumentos por chamada	xargs -n 2
+# -I {}	Substitui {} pelo argumento no comando	xargs -I{} mv {} {}.bak
+# -P N	Executa N processos em paralelo	xargs -P 4
+# -0	Usa null como separador (para nomes com espaços)	find -print0 | xargs -0
+# -t	Mostra o comando antes de executar (verbose)	xargs -t rm
+# -p	Pede confirmação antes de cada execução	xargs -p rm
+# -L N	N linhas de entrada por chamada	xargs -L 1
+# --no-run-if-empty	Não executa se a entrada estiver vazia	xargs --no-run-if-empty rm
 
-# Remove dir by time.
+
+# Create three files:
+echo 'one two three' | xargs mkdir
+
+# Remove dir by time:
 $find /tmp -mtime +14 | xargs rm
 
-# Print the command.
-$ echo 'one two three' | xargs -t rm
+# Print the command:
+echo 'one two three' | xargs -t rm
 
-# Prompt.
-$ echo 'one two three' | xargs -p touch
+# Prompt:
+echo 'one two three' | xargs -p touch
 
-# Multiple commands.
-$ cat foo.txt | xargs -I % sh -c 'echo %; mkdir %'
+# Multiple commands:
+cat foo.txt | xargs -I % sh -c 'echo %; mkdir %'
+
+# Print paths by line:
+echo -n "$PATH" | xargs  -d: -I{} echo {} | sort | uniq
+
+# ERRADO — quebra em nomes com espaço
+find . -name "*.jpg" | xargs rm
+
+# CORRETO — separador null preserva nomes com espaço
+find . -name "*.jpg" -print0 | xargs -0 rm
+
+# Criar backup de cada arquivo .conf
+ls *.conf | xargs -I{} cp {} {}.bak
+
+# Mover arquivos para outro diretório mantendo o nome
+find . -name "*.py" | xargs -I{} mv {} /opt/scripts/{}
+
+# Criar diretórios com base em uma lista
+cat projetos.txt | xargs -I{} mkdir -p /var/www/{}
+
+# Fazer curl para múltiplos endpoints
+cat urls.txt | xargs -I{} curl -s {} -o /dev/null -w "%{http_code} {}\n"
+
+# Comprimir 8 arquivos em paralelo (usa múltiplos núcleos)
+find . -name "*.log" -print0 | xargs -0 -P 8 gzip
+
+# Baixar múltiplos arquivos em paralelo
+cat lista_de_urls.txt | xargs -P 5 -I{} wget -q {}
+
+# Redimensionar imagens em paralelo com ImageMagick
+find . -name "*.png" -print0 | xargs -0 -P 4 -I{} convert {} -resize 800x600 {}opt
+
+# Mostrar 2 arquivos por vez com cat
+ls *.txt | xargs -n 2 cat
+
+# Verificar 10 URLs por vez
+cat urls.txt | xargs -n 10 curl --head
+
+# Ver como os argumentos são agrupados (verbose)
+seq 1 10 | xargs -n 3 echo
+# Saída:
+# 1 2 3
+# 4 5 6
+# 7 8 9
+# 10
+
+# PERIGOSO — rm sem argumentos pode falhar ou apagar coisas erradas
+find . -name "*.tmp" | xargs rm
+
+# SEGURO — não executa rm se não houver arquivos .tmp
+find . -name "*.tmp" | xargs --no-run-if-empty rm
+
+

@@ -1,0 +1,6 @@
+# rsync - copy only what changed - securely resumes over SSH.
+
+rsync -avh --progress ./source /mnt/backup
+    -a  # Archive mode.
+    -v  # Verbose.
+    -h  # Human readable.

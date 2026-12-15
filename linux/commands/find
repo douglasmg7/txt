@@ -1,3 +1,5 @@
+# find
+
 find .
   List all path from all files from current directory.
 
@@ -36,3 +38,9 @@ find -name <file_name> -print0
 
 find -name <file_name> -print0 | xargs -0 cat
   Print file content
+
+# Execute a commad for each file find:
+find . -name "*.log" -mtime +30 -exec rm {} \;    # {} is the file name found.
+
+# Delete found files:
+find . -name "*.log" -mtime +30 -delete

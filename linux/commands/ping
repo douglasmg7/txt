@@ -1,0 +1,4 @@
+# ping
+
+# Ping three times:
+ping -c 3 8.8.8.8

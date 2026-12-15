@@ -1,0 +1,8 @@
+# amoxide
+am
+am-tui
+
+# Config shells:
+am setup bash
+am setup zsh
+am setup fish

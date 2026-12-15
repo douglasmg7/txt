@@ -41,7 +41,12 @@ echo hello_world.py | entr python hello_world.py
 
 # Shell
 bash
-
+fish    # Friendly interactive
+zsh     # Mac and developers - packed with features
+ash     # Alpine - BusyBox shell - lightweight
+dash    # Debian and Ubuntu - tiny and fast
+# Get a list of installed shells:
+cat /etc/shells
 
 # Study again
 fzf
@@ -53,13 +58,13 @@ brush
 # Wifi
 impala
 
-# Disk
+# disk
+ncdu    # File system size
+duf     # Disk usage
+lsblk   # Mountain disk
 du -sh  # Current dir
 du <dir_name> -sh
 df -h   # System
-ncdu    # Current dir by dir
-duf     # System
-lsblk   # Mountain disk
 
 # Web
 httpie - written in python.
@@ -110,6 +115,7 @@ https://github.com/abhixdd/ghgrab#installation
 #  Unlike standard copy commands (cp or scp), rsync uses a delta-transfer algorithm that only sends the changed blocks of files, making it ideal for incremental backups and server migrations.
 lazyrsync
 https://lazyrsync.westpoint.io/
+rsync
 
 # todo
 tuxedo
@@ -123,3 +129,84 @@ ufw
 
 # increment
 seq
+
+# vpn
+WireGuard
+
+# memory
+free
+vmstat
+vmstat 1
+cat /proc/meminfo
+
+# terminal
+st
+
+kitty   # The fast, feature-rich, cross-platform, GPU based terminal.
+https://sw.kovidgoyal.net/kitty/
+
+wezterm # Powerful cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust.
+https://wezterm.org/
+
+ghostty # Fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
+https://ghostty.org/
+
+alacritty   # Modern terminal emulator that comes with sensible defaults, but allows for extensive configuration.
+https://alacritty.org/
+
+xterm   # Standard terminal emulator application for the X Window System (X.org).
+https://xterm.dev/
+
+terminator
+https://gnome-terminator.org/
+
+Best overall: Kitty
+Best for raw speed: Alacritty
+Best all-in-one, no multiplexer needed: WezTerm or Ghostty
+Best for managing many servers at once: Terminator
+
+# kernel modules:
+lsmod   # List loaded modules.
+modinfo <module>    # Show module details - from selected module listed by lsmod.
+insmod <module>     # Load a module manually.
+rmmod <module>      # Remove a module manually.
+modprobe -v <module>            # Load module + all dependencies.
+
+# Secure Boot Enable - Only load signing modules by a trust key.
+# /sys - List every device the kernel knows about - a live map of your hardware.
+# DMA - Direct memory access - pass ifnormation from the hardware directo to ram.
+# udev - Things to do when a device is connected. 
+
+# watch
+watch
+
+# calc
+expr
+
+# misc
+whoami
+hostname
+
+# prompt
+starship
+# Nerd Font Symbols Preset
+starship preset nerd-font-symbols -o ~/.config/starship.toml -f
+starship preset bracketed-segments -o ~/.config/starship.toml -f
+starship preset catppuccin-powerline -o ~/.config/starship.toml -f
+starship preset tokyo-night -o ~/.config/starship.toml -f
+starship preset jetpack -o ~/.config/starship.toml -f
+
+# ssl
+ssh
+mosh    # Must be installed in both sides - Mobile shell, surviving disconnects with local echo and line editing
+
+# hardware
+lsxw    # A small tool to provide detailed information on the hardware configuration of the machine
+
+# system information
+fastfetch
+
+# Select executable:
+echo $(compgen -c | fzf)
+echo $(compgen -c | fzf --color=bw --reverse --border)
+

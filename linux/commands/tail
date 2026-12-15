@@ -6,5 +6,8 @@ tail file_name
 # Print last 3 lines:
 tail -3 file_name
 
-# Keep updating:
+# Follow - keep reading the file:
 tail -f
+
+# Show only last erros:
+tail -f <file> | grep -i "error"

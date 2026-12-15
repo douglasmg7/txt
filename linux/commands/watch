@@ -1,0 +1,4 @@
+# watch
+
+# Run the command each 1 second and show diff:
+watch -d -n 1 free

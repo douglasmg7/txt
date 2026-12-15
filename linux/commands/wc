@@ -1,0 +1,5 @@
+# wc - word count
+
+# Count lines only:
+cat <file> | wc -l
+wc -l <file>
