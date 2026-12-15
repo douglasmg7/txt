@@ -29,3 +29,33 @@ r.*t $SHELL
 # Work just like single quotes, except that the shell expands any variable that appear in double quotes:
 echo "r.*t $SHELL"
 r.*t /bin/bash
+
+# Run into a subshell (new process that start with a copy of process that start it):
+x=1; (x=2; echo "inside $x"); echo "outside $x"
+x=1; ( x=2; echo "inside $x" ); echo "outside $x"
+x=1; ( x=2; echo "inside $x"; ); echo "outside $x"
+
+# Run inside the same process, not a subshell:
+x=1; { x=2; echo "inside $x"; }; echo "outside $x"
+{ cd txt; }     # Need space after '{' and befor '}'. Need ';' after the command.
+
+# Obs:
+( ... )     # Do this in a copy.
+{ ...; }     # Do this right here.
+
+# go.sh
+cd /etc; pwd;
+# run in the subshell:
+./go.sh    # Current shell stay in the same dir. 
+# run in the the current shell:
+source ./go.sh    # Current shell changed to /etc. 
+. ./go.sh    # Current shell changed to /etc. 
+
+# Print subshell pid:
+(echo $BASHPID)
+
+# Print current shell pid:
+echo $BASHPID
+
+# Each command in the pipe run in its own process:
+a | b | c
