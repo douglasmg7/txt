@@ -1,0 +1,27 @@
+# file descriptors
+
+# List all file descriptors:
+ls -l /proc/<PID>/fd    # To see each descriptor number and what resource it points to.
+
+# Count open descriptors:
+ls /proc/<PID>/fd | wc -l   # To get the total number of active file descriptors.
+
+# Inspect descriptor flags and offsets:
+cat /proc/<PID>/fdinfo/<FD_NUMBER>  # to see file offsets and flags like O_CLOEXEC or access modes.
+
+# To view all open files, network sockets, and shared libraries.
+lsof -p <PID> 
+
+# Combine pgrep and lsof.
+lsof -p $(pgrep -n python3)     # -n Select only the newest process.
+
+
+# Common File Descriptor Targets:
+    0: Standard input (stdin).
+    1: Standard output (stdout).
+    2: Standard error (stderr) - usually pointing to /dev/pts/* or /dev/null.
+    socket:[inode]: An active TCP, UDP, or Unix domain socket.
+    pipe:[inode]: An anonymous pipe used for inter-process communication.
+    anon_inode:[eventpoll]: Kernel event mechanisms like epoll or eventfd.
+
+
