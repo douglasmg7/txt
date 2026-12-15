@@ -1,0 +1,21 @@
+# Currently running services:
+systemctl list-units --type=service --state=running
+
+# All loaded services (including inactive):
+systemctl list-units --type=service --all
+
+# All installed service files (enabled, disabled, masked):
+systemctl list-unit-files --type=service
+
+# Services enabled at boot:
+systemctl list-unit-files --type=service --state=enabled
+
+# Failed services:	
+systemctl list-units --type=service --state=failed
+
+# Search by name (using a wildcard)	:
+systemctl list-units --type=service "ssh*"
+
+# Timers:
+systemctl list-timers
+

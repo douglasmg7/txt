@@ -1,0 +1,32 @@
+# Coferir pagamentos do MEI
+# include fish config to dotfiles.
+# include alacritty to dotfiles.
+# include amoxide tomls files to dotfiles
+
+
+# Study
+axum
+leptos
+ratatui
+    ~/code/rust_study/ratatui_demo/
+ai
+    ~/code/temp/antigravity_test
+    ~/code/temp/claude_test/
+    ~/code/temp/ollama_test
+    ~/Downloads/git/dio-agent
+    claude
+claude-course
+    ~/code/claude_code_the_practical_guide/starting-project
+ai-agents-workflow
+    ~/Downloads/git/ai-agents-workflows-course/code
+    ~/code/ai_agent_workflows
+awd
+sed
+regep
+xterm
+    ~/code/xterm_demo/
+    ~/code/unkernel_demo/
+    ~/code/temp/unkernel/
+    ~/code/temp/hello_wasm//
+dio
+

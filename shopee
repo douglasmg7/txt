@@ -1,0 +1,84 @@
+App de compras da Shopee
+    Maree
+
+EPI
+    Colete
+    Luvas
+    Bota
+
+Bermuda somente se for jeans ou cargo
+
+Regras de segurança dentro do hub
+    Vel max de 5km/h
+    Estacionar de ré
+    Farol aceso
+    Pisca alerta ligado
+    Freio de mão
+    Calço de pneu
+    Onde guardar a chave
+
+Disponibilidade no App SPA:
+    Preferência do motorista
+        Escolha os dias, turnos e regiões que pode rodar
+        Definir para a semana atual e próxima semana
+    Confirmação de disponibilidade
+        Cofirme presença para o dia seguinte - todos os dias
+    No dia da rota
+        Recebera uma notificação de convocado para realizar entrega
+
+Verificação facial no App
+
+Informações do pacote
+    Após a bipagem todas as informações do pacote apareceram na tela das entregas
+    Clicando no BR do pacote, é possível acessar detalhes como destinstário, endereço e histórico de rota.
+
+Inicio das entregas
+    Clique em entregue e escaneie o QR code do pacote.
+    Se houver erro na leitura, clique no lápis e digite o código manualmente.
+    Prova de entrega
+        Tipo de recebedor - quem recebeu
+        Nome, cpf ou rg
+        Foto do pacote 
+            Código de rastreio (BR)
+            Nome e dados do comprador
+
+        Foto da faixada
+            Evidenciando o número
+            E o pacote
+        Campo de observações
+            Se necessário
+        Assinatura do recebedor
+
+        Manter a geolocalização ativada
+
+    Caso não consiga entregar
+        Clicar em ocorrência
+        Selecione o motivo
+        Incluir evidência
+            Fotos
+            Incluir observação
+
+Nota fiscal
+    Limite de faturamento de R$ 81.000,00 por ano.
+    Emitir nota fiscal das entregas realizadas
+
+    Valor cai na conta ShopeePay
+    Entregas de seg a domingo
+    Emitir nf de seg a quarta das entregas da semana anterior
+    Pagamentos em toda quinta
+    Aba faturamento
+        Acompanha nf emitidas
+        Detalhes de cada pagamento
+
+    Antes de enviar qualque nf é necessário realizar cadastro no portal de gestão NFS-e com o cnpj do mei
+    Criar login - Fazer primeiro acesso
+
+    Canal de atendimento
+        (11) 2770-1438 - Whatsup - seg a sab de 08 as 20h - exceto feriados
+
+Após receber a convocação
+    É necessário aceitar
+
+Status da fila
+    Realizar registro manual, caso o status da fila não apareça
+    

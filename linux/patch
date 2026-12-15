@@ -1,0 +1,5 @@
+# patch - apply a diff file to an original
+
+#
+patch --dry-run -p1 < changes.diff
+

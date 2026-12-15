@@ -1,0 +1,22 @@
+# starship - The minimal, blazing-fast, and infinitely customizable prompt for any shell!
+
+# Install
+sudo pacman -S starship
+
+# Create the config gruvbox-rainbow:
+mkdir -p ~/.config
+# Backup:
+cp ~/.config/starship.toml ~/.config/starship.toml.bak 2>/dev/null   # keep what you had
+starship preset gruvbox-rainbow -o ~/.config/starship.toml -f
+
+# If you just want to look before you leap, drop the -o flag and the preset prints to your terminal instead:
+starship preset tokyo-night | less
+
+# List default presets:
+starship preset --list
+
+# Breaks down every segment currently on your prompt in plain English:
+starship explain
+
+# Shows you which module is slow if your prompt ever starts dragging
+starship timings

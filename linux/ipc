@@ -1,0 +1,56 @@
+# IPC - Inter Process Comunication
+
+#############################################################
+#   Using pipe - |
+#############################################################
+ls -l | grep flow
+
+# Create a pipe:
+mkfifo my_pipe
+❯ ls -l my_pipe
+prw-r--r-- 1 douglasmg7 douglasmg7 0 Dec 14 16:28 my_pipe
+
+# Terminal-1
+cat my_pipe
+
+# Terminal-2
+echo "Hello from the other side" > my_pipe
+
+
+#############################################################
+#   Using signals
+#############################################################
+# Can not send data.
+
+# See list of signals:
+kill -l
+
+# Listen to a signal:
+trap "echo caught it" SIGUSR1
+
+# Send a signal to the same shell:
+kill -USR1 $$
+
+
+#############################################################
+#   Using files
+#############################################################
+# Kernel send messages thrull files.
+head -n 3 /proc/meminfo
+
+
+#############################################################
+#   Using sockets
+#############################################################
+# Two way communication.
+#
+# network sockets
+#
+# Unix domain sockets
+
+# Show user domain sockets:
+ss -x
+
+# Show network connections:
+ss -t
+
