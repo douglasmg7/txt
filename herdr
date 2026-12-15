@@ -1,0 +1,34 @@
+# herdr
+
+###############################
+# Config
+###############################
+
+# Reload config:
+herdr server reload-config
+
+# Show a example config file:
+herdr --default-config
+
+# ?
+herdr machie add name@127.1.1.123
+
+
+###############################
+# Shortcuts
+###############################
+
+# Reload config:
+prefix, shift-r
+
+# Search pane:
+prefix, g
+
+# Rename workspace:
+prefix, shift-w
+
+# Rename tab:
+prefix, shift-t
+
+# Rename pane:
+prefix, shift-p

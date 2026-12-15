@@ -140,6 +140,7 @@ vmstat 1
 cat /proc/meminfo
 
 # terminal
+tset -q     # Show current terminal in use.
 st
 
 kitty   # The fast, feature-rich, cross-platform, GPU based terminal.
