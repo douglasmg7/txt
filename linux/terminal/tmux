@@ -1,88 +1,124 @@
-Ctrl-b c Create new window
-Ctrl-b d Detach current client
-Ctrl-b l Move to previously selected window
-Ctrl-b n Move to the next window
-Ctrl-b p Move to the previous window
-Ctrl-b & Kill the current window
-Ctrl-b , Rename the current window
-Ctrl-b % Split vertical
-Ctrl-b " Split horizontal
-Ctrl-b q Show pane numbers (used to switch between panes)
-Ctrl-b o Switch to the next pane
-Ctrl-b ? List all keybindings
-Ctrl-b w (List all windows / window numbers)
+# tmux - terminal multiplexer
 
-ctrl-b ctr-arrow - resize panes
-ctrl-b arrow - change pane
+############################### 
+# Shortcuts
+############################### 
 
-ctrl-b [ Scroll mode
-q		 Quit scroll mode
+# Create new window:
+prefix, c 
 
-# list sessions
+# Detach current client:
+prefix, d 
+
+# Move to previously selected window:
+prefix, l 
+
+# Move to the next window:
+prefix, n 
+
+# Move to the previous window:
+prefix, p 
+
+# Kill the currrent window:
+prefix, & 
+
+# Rename the current window:
+prefix, , 
+
+# Split vertical:
+prefix, % 
+
+# Split horizontal:
+prefix, " 
+
+# Show pane numbers (used to switch between panes):
+prefix, q 
+
+# Switch to the next pane:
+prefix, o
+
+# List all keybindings:
+prefix, ? 
+
+# List all windows - window numbers:
+prefix, w 
+# Quit:
+q
+
+# Resize panes:
+prefix, ctr-arrow
+
+# Move to other pane:
+prefix, arrow key
+
+# Go to specific window:
+prefix, 2
+  
+# Detached from session:
+prefix, d
+
+# Scroll mode:
+prefix, b [ 
+# Quit:
+q
+
+# Full screen a pane:
+prefix, z
+
+# close pane:
+ctrl-d
+
+  
+############################### 
+# Sessions
+############################### 
+
+# List sessions:
 tmux ls
 
-# attach to session 0
+# Attach to session 0:
 tmux attach -t 0
 
-# create a new session with the name database
+# Create a new session with the name database:
 tmux new -s database
 
-# rename existing session
+# Rename existing session:
 tmux rename-session -t 0 database
 
-# full screen a pane
-prefix z
 
-# powerline configuration - add to ~/tmux.conf
-source /usr/local/lib/python2.7/dist-packages/powerline/bindings/tmux/powerline.conf
-set-option -g default-terminal "screen-256color"
-# modifying ~/.bashrc
-export TERM=xterm-256color
+############################### 
+# Scripts
+############################### 
 
-# remap prefix to <C-a>
+# Remap prefix from c-b to C-a:
 unbind C-b
 set -g prefix C-a
 bind C-a send-prefix
 
-# tmux: need UTF-8 locale (LC_CTYPE) but have ANSI_X3.4-1968
-# Uncomment.
-/etc/locale.gen
-  en_US.UTF-8 UTF-8
-> locale-gen
-
-# Reload config file.
-:source-file ~/.tmux.conf
+# Reload tmux config file:
 tmux source-file ~/.tmux.conf
+:source ~/.tmux.conf
 
-# close pane
-ctrl+d
-  
-# go to specific window
-ctrl+c 2
-  
-# detached from session
-prefix d
 
-# connect to session 0
-tmux attach -t
+############################### 
+# Scripts
+############################### 
 
-# tmux ls
-list created sessions
-
-# Install plugins manage.
-git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
-
-# Instal plugins.
+# Instal plugins:
 prefix + I
 
-# Uninstalling plugins
-Remove (or comment out) plugin from the list.
-Press prefix + alt + u (lowercase u as in uninstall) to remove the plugin.
-All the plugins are installed to ~/.tmux/plugins/ so alternatively you can find plugin directory there and remove it.
+# Update installed plugins:
+prefix + U  # Uppercase u.
 
-# Installs new plugins from GitHub or any other git repository
+# Uninstalling plugins.
+# Comment plugin in ~/.tmux.conf:
+# Remove commneted plugin:
+prefix, alt-u   # Lowercase u.
+# All plugins are automatically installed in ~/.tmux/plugins/ so alternatively you remove it after uninstall.
+
+# Installs new plugins automatically downloading them from GitHub or any other git repository:
 Refreshes TMUX environment
 prefix + U
 
-# Updates plugin(s)
-prefix + alt + u
+# Updates installed plugins:
+prefix, alt-u
