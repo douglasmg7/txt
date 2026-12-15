@@ -1,0 +1,5 @@
+# fish shell
+
+# Reload config:
+exec fish
+source ~/.config/fish/config.fish
