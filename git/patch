@@ -1,0 +1,10 @@
+# Using git to patch
+
+# Just check, nothing was made:
+git apply --check --reverse file.diff
+
+# See summary stats (files changed, insertions, deletions) - nothing happens:
+git apply --stat file.diff
+
+# Make a patch, and list erros:
+git apply --reject --reverse file.diff
