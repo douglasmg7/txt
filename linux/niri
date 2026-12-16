@@ -1,0 +1,76 @@
+# niri installation
+
+# packages:
+niri
+fuzzel
+swaybg
+swaylock
+x waybar
+x jet brains mono nerd
+x xwayland satellite
+x rofi
+x grim - screen shot
+noctalia
+
+# Important hotkeys:
+super-shift-/
+
+# Open termial:
+super-t
+
+# Full screen:
+super-f
+
+# Workspace up:
+super-pgup
+
+# Config file:
+~/.config/niri/config.kdl
+prefer-no-csd
+
+input {
+    keyboard {
+        repeat-rate 35
+        repeat-delay 200
+    }
+}
+
+layout {
+    gaps 5
+
+    focus-ring {
+        width 1.5
+    }
+
+    border {
+        width 1.5
+    }
+}
+
+workspace a {
+}
+workspace b {
+}
+workspace c {
+}
+
+window-rule {
+    match title="Firefox"
+    open-on-workspace "c"
+    open-maximized true
+}
+
+focus-follows-mouse
+re-watch 4:00
+
+# Find monitor:
+niri msg outputs
+
+# Start niri:
+niri
+
+# Quit niri
+pkill niri
+
+
+

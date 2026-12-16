@@ -2,6 +2,7 @@
 # include fish config to dotfiles.
 # include alacritty to dotfiles.
 # include amoxide tomls files to dotfiles
+include yazi config file to dotfiles
 
 
 # Study
