@@ -1,2 +1,7 @@
-# Show debug.
+# yazi
+
+# Show debug:
 yazi --debug
+
+# Search file/directory using fzf:
+shift-z
