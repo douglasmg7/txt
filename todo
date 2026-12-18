@@ -3,6 +3,9 @@
 # include alacritty to dotfiles.
 # include amoxide tomls files to dotfiles
 include yazi config file to dotfiles
+include zeditor config file to dotfiles
+include nvim-chad config file to dotfiles
+game soundtrack
 
 
 # Study

@@ -8,6 +8,7 @@ mkdir -p ~/.config
 # Backup:
 cp ~/.config/starship.toml ~/.config/starship.toml.bak 2>/dev/null   # keep what you had
 starship preset gruvbox-rainbow -o ~/.config/starship.toml -f
+starship preset pure-preset -o ~/.config/starship.toml -f
 
 # If you just want to look before you leap, drop the -o flag and the preset prints to your terminal instead:
 starship preset tokyo-night | less

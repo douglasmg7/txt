@@ -1,0 +1,474 @@
+"$schema" = "https://starship.rs/config-schema.json"
+
+# To scan inside directories for git e etc...
+scan_timeout = 200
+
+# For starship commands
+command_timeout = 500
+
+# Line at prompt begin
+add_newline = false
+
+# ?
+follow_symlinks = false
+
+format = """
+$all\
+$line_break\
+$character
+"""
+
+right_format = """
+"""
+
+continuation_prompt = '▶▶ '
+
+palette = "catppuccin_latte"
+# palette = "chroma_divider"
+# palette = "tokyonight_night"
+# palette = "gruvbox_dark"
+# palette = "one_dark"
+
+# [fill]
+# symbol = "+"
+
+[username]
+style_user = "yellow"
+style_root = "red bold"
+format = "[$user@]($style)"
+disabled = false
+show_always = true
+
+[hostname]
+ssh_only = false
+ssh_symbol = '🌐 '
+style = "yellow"
+format = '[$ssh_symbol$hostname]($style): '
+
+# [localip]
+# ssh_only = false
+# format = '@[$localipv4](bold red) '
+# disabled = false
+
+[directory]
+# style = "fg:#769ff0 bg:#394260"
+style = "sapphire"
+read_only_style = "sapphire"
+# format = "[$path]($style)"
+format = '[$path]($style)[$read_only]($read_only_style) '
+truncation_length = 8
+truncate_to_repo = false
+truncation_symbol = ".../"
+
+# [env_var]
+# variable = 'SHELL'
+# default = 'unknown shell'
+
+[battery]
+disabled = false
+format = '[$symbol$percentage]($style) '
+
+[[battery.display]] # 'bold red' style and discharging_symbol when capacity is between 0% and 10%
+threshold = 10
+style = 'bold red'
+
+[[battery.display]] # 'bold yellow' style and 💦 symbol when capacity is between 10% and 30%
+threshold = 30
+style = 'bold yellow'
+
+
+[git_branch]
+# symbol = ""
+# style = "bg:#394260"
+# format = '[[ $symbol $branch ](fg:#769ff0 bg:#394260)]($style)'
+format = "  [$symbol$branch]($style)"
+
+[character]
+success_symbol = "[❯](bold color_t_lang)[❯](bold color_t_time)"
+error_symbol = "[✗❯](bold red)"
+
+[shell]
+fish_indicator = '󰈺 '
+powershell_indicator = '_'
+unknown_indicator = 'mystery shell'
+style = 'cyan bold'
+disabled = false
+
+# git
+# $ - stash
+# x - deleted
+# ! - modified
+# ? - unttracked
+
+[git_status]
+format = "[$untracked$staged$modified$renamed$conflicted$ahead_behind ]($style)"
+# options available for format
+staged = "[+](green)"
+modified = "[!](yellow)"
+renamed = "[»](blue)"
+deleted = "[-](red)"
+untracked = "[?](red)"
+stashed = "[≡](lavender)"
+conflicted = "[✖](red bold)"
+
+ahead = "[⇡${count}](teal)"
+behind = "[⇣${count}](peach)"
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](mauve)"
+
+# [status]
+# style = 'bg:blue'
+# symbol = '🔴 '
+# success_symbol = '🟢 SUCCESS'
+# format = '[\[$symbol$common_meaning$signal_name$maybe_int\]]($style) '
+# map_symbol = true
+# disabled = false
+
+[sudo]
+style = 'bold green'
+symbol = '👩‍💻 '
+disabled = false
+
+[jj_bookmark]
+symbol = ""
+style = "bg:#394260"
+format = '[[ $symbol $bookmark(@$remote)$diverged( \\(+$overflow_count others\\)) ](fg:#769ff0 bg:#394260)]($style)'
+
+[jj_status]
+style = "bg:#394260"
+format = "[[($all )](fg:#769ff0 bg:#394260)]($style)"
+
+[package]
+format = 'via [🎁 $version](208 bold) '
+
+[nodejs]
+symbol = ""
+format = "[ $symbol( $version) ](#A5E3A1)"
+
+[bun]
+detect_files = ["bun.lock", "bun.lockb"]
+
+[c]
+symbol = " "
+format = "[ $symbol( $version) ]($style)"
+
+[rust]
+symbol = ""
+format = "[ $symbol( $version) ]($style)"
+
+[golang]
+symbol = ""
+format = "[ $symbol( $version) ]($style)"
+detect_files = ["go.mod"]
+
+[php]
+symbol = ""
+format = "[ $symbol( $version) ]($style)"
+
+[java]
+symbol = " "
+format = "[ $symbol( $version) ]($style)"
+
+[kotlin]
+symbol = ""
+
+[cmd_duration]
+min_time = 1
+show_milliseconds = true
+# show_notifications = true
+format = 'underwent [$duration](bold yellow)'
+
+[palettes.chroma_divider]
+color_t_lang = "#fc82df"  # t=0.75 text color (OKLab L +0.07)
+color_t_time = "#ffca82"  # t=1.00 text color (OKLab L +0.07)
+color_error = "#ff3355"  # Error: paired with the ✗ shape
+
+[palettes.custom1]
+# --- background ---
+crust = "#11111b"
+mantle = "#181825"
+base = "#1e1e2e"  # git branch bg
+
+overlay2 = "#9399b2"
+overlay1 = "#7f849c"
+overlay0 = "#6c7086"
+
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+
+# --- text ---
+text = "#cdd6f4"
+subtext1 = "#bac2de"
+subtext0 = "#a6adc8"
+
+# NOTE: Custom Palettes
+#
+# --- accents (catppuccin_mocha) ---
+rosewater = "#f5e0dc"
+flamingo = "#f2cdcd"
+pink = "#f5c2e7"
+mauve = "#cba6f7"
+red = "#f38ba8"
+maroon = "#eba0ac"
+peach = "#fab387"
+yellow = "#f9e2af"
+green = "#a6e3a1"
+teal = "#94e2d5"
+sky = "#89dceb"
+sapphire = "#74c7ec"
+blue = "#89b4fa"
+lavender = "#b4befe"  # git branch fg
+
+[palettes.gruvbox_dark]
+# --- background ---
+crust = "#1d2021"
+mantle = "#282828"
+base = "#fbf1c7"  # git branch bg
+
+surface0 = "#3c3836"
+surface1 = "#504945"
+surface2 = "#665c54"
+
+overlay0 = "#7c6f64"
+overlay1 = "#a89984"
+overlay2 = "#bdae93"
+
+# --- text ---
+text = "#ebdbb2"
+subtext0 = "#d5c4a1"
+subtext1 = "#fbf1c7"
+
+# --- accents gruvbox ---
+rosewater = "#fbf1c7"
+flamingo = "#fe8019"
+pink = "#d3869b"
+mauve = "#d3869b"
+red = "#cc241d"
+maroon = "#fb4934"
+peach = "#fe8019"
+yellow = "#d79921"
+green = "#98971a"
+teal = "#8ec07c"
+sky = "#8ec07c"
+sapphire = "#83a598"
+blue = "#458588"
+lavender = "#d3869b"  # git branch fg
+
+[palettes.tokyonight_night]
+# --- background ---
+crust = "#16161e"
+mantle = "#16161e"
+base = "#1a1b26"  # git branch bg
+
+surface0 = "#292e42"
+surface1 = "#3b4261"
+surface2 = "#414868"
+
+overlay0 = "#565f89"
+overlay1 = "#737aa2"
+overlay2 = "#9aa5ce"
+
+# --- text ---
+text = "#c0caf5"
+subtext0 = "#a9b1d6"
+subtext1 = "#c0caf5"
+
+# --- accents tokyonight ---
+rosewater = "#c0caf5"
+flamingo = "#ff9e64"
+pink = "#f7768e"
+mauve = "#bb9af7"
+red = "#f7768e"
+maroon = "#f7768e"
+peach = "#ff9e64"
+yellow = "#e0af68"
+green = "#9ece6a"
+teal = "#7dcfff"
+sky = "#7dcfff"
+sapphire = "#7aa2f7"  # dir fg
+blue = "#7aa2f7"
+lavender = "#bb9af7"  # git branch fg
+
+[palettes.solarized_osaka]
+# --- background ---
+crust = "#00141a"
+mantle = "#002029"
+base = "#002b36"  # git branch bg
+
+surface0 = "#073642"
+surface1 = "#0f3b47"
+surface2 = "#124652"
+
+overlay0 = "#586e75"
+overlay1 = "#657b83"
+overlay2 = "#839496"
+
+# --- text ---
+text = "#93a1a1"
+subtext0 = "#839496"
+subtext1 = "#93a1a1"
+
+# --- accents ---
+rosewater = "#eee8d5"
+flamingo = "#dc322f"
+pink = "#d33682"
+mauve = "#6c71c4"
+red = "#dc322f"
+maroon = "#cb4b16"
+peach = "#cb4b16"
+yellow = "#b58900"
+# green = "#859900"
+green = "#61AFEF"
+# teal = "#2aa198"
+teal = "#94e2d5"
+sky = "#2aa198"
+sapphire = "#268bd2"  # dir fg
+blue = "#268bd2"
+lavender = "#f84668"  # git branch fg
+
+[palettes.one_dark]
+# --- background ---
+crust = "#21252B"
+mantle = "#282C34"
+base = "#181825"  # git branch bg
+
+surface0 = "#353B45"
+surface1 = "#3E4452"
+surface2 = "#484F5E"
+overlay0 = "#5C6370"
+overlay1 = "#636D83"
+overlay2 = "#ABB2BF"
+
+# --- text ---
+text = "#ABB2BF"
+subtext0 = "#5C6370"
+subtext1 = "#ABB2BF"
+
+# --- accents ---
+rosewater = "#ABB2BF"
+flamingo = "#E06C75"
+pink = "#C678DD"
+mauve = "#C678DD"
+red = "#E06C75"
+maroon = "#E06C75"
+peach = "#D19A66"
+yellow = "#E5C07B"
+green = "#98C379"
+teal = "#56B6C2"
+sky = "#56B6C2"
+sapphire = "#61AFEF"  # dir fg
+blue = "#61AFEF"
+lavender = "#61AFEF"  # git branch fg
+
+# Palette definitions
+[palettes.catppuccin_latte]
+rosewater = "#dc8a78"
+flamingo = "#dd7878"
+pink = "#ea76cb"
+mauve = "#8839ef"
+red = "#d20f39"
+maroon = "#e64553"
+peach = "#fe640b"
+yellow = "#df8e1d"
+green = "#40a02b"
+teal = "#179299"
+sky = "#04a5e5"
+sapphire = "#209fb5"
+blue = "#1e66f5"
+lavender = "#7287fd"
+text = "#4c4f69"
+subtext1 = "#5c5f77"
+subtext0 = "#6c6f85"
+overlay2 = "#7c7f93"
+overlay1 = "#8c8fa1"
+overlay0 = "#9ca0b0"
+surface2 = "#acb0be"
+surface1 = "#bcc0cc"
+surface0 = "#ccd0da"
+base = "#eff1f5"
+mantle = "#e6e9ef"
+crust = "#dce0e8"
+
+[palettes.catppuccin_frappe]
+rosewater = "#f2d5cf"
+flamingo = "#eebebe"
+pink = "#f4b8e4"
+mauve = "#ca9ee6"
+red = "#e78284"
+maroon = "#ea999c"
+peach = "#ef9f76"
+yellow = "#e5c890"
+green = "#a6d189"
+teal = "#81c8be"
+sky = "#99d1db"
+sapphire = "#85c1dc"
+blue = "#8caaee"
+lavender = "#babbf1"
+text = "#c6d0f5"
+subtext1 = "#b5bfe2"
+subtext0 = "#a5adce"
+overlay2 = "#949cbb"
+overlay1 = "#838ba7"
+overlay0 = "#737994"
+surface2 = "#626880"
+surface1 = "#51576d"
+surface0 = "#414559"
+base = "#303446"
+mantle = "#292c3c"
+crust = "#232634"
+
+[palettes.catppuccin_macchiato]
+rosewater = "#f4dbd6"
+flamingo = "#f0c6c6"
+pink = "#f5bde6"
+mauve = "#c6a0f6"
+red = "#ed8796"
+maroon = "#ee99a0"
+peach = "#f5a97f"
+yellow = "#eed49f"
+green = "#a6da95"
+teal = "#8bd5ca"
+sky = "#91d7e3"
+sapphire = "#7dc4e4"
+blue = "#8aadf4"
+lavender = "#b7bdf8"
+text = "#cad3f5"
+subtext1 = "#b8c0e0"
+subtext0 = "#a5adcb"
+overlay2 = "#939ab7"
+overlay1 = "#8087a2"
+overlay0 = "#6e738d"
+surface2 = "#5b6078"
+surface1 = "#494d64"
+surface0 = "#363a4f"
+base = "#24273a"
+mantle = "#1e2030"
+crust = "#181926"
+
+[palettes.catppuccin_mocha]
+rosewater = "#f5e0dc"
+flamingo = "#f2cdcd"
+pink = "#f5c2e7"
+mauve = "#cba6f7"
+red = "#f38ba8"
+maroon = "#eba0ac"
+peach = "#fab387"
+yellow = "#f9e2af"
+green = "#a6e3a1"
+teal = "#94e2d5"
+sky = "#89dceb"
+sapphire = "#74c7ec"
+blue = "#89b4fa"
+lavender = "#b4befe"
+text = "#cdd6f4"
+subtext1 = "#bac2de"
+subtext0 = "#a6adc8"
+overlay2 = "#9399b2"
+overlay1 = "#7f849c"
+overlay0 = "#6c7086"
+surface2 = "#585b70"
+surface1 = "#45475a"
+surface0 = "#313244"
+base = "#1e1e2e"
+mantle = "#181825"
+crust = "#11111b"

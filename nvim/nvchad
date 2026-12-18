@@ -92,3 +92,6 @@ gi
 # Jump to the exact mark of your last edit.
 `.
 '.
+
+# Reload .vimrc and lua files:
+:restart

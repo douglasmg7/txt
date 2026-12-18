@@ -191,6 +191,7 @@ hostname
 # prompt
 starship
 # Nerd Font Symbols Preset
+starship preset pure-preset -o ~/.config/starship.toml -f
 starship preset nerd-font-symbols -o ~/.config/starship.toml -f
 starship preset bracketed-segments -o ~/.config/starship.toml -f
 starship preset catppuccin-powerline -o ~/.config/starship.toml -f

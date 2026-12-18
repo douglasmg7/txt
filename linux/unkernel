@@ -26,7 +26,9 @@ unkernel --timeout 60 --input '{8}uname -a\n{2}poweroff\n'   # scripted: wait, t
 unkernel --help                          # everything else
 
 # Example of several options:
-unkernel --cpus 2 --data my-data.img --mount ./temp:/work
+unkernel --cpus 4 --data my-data.img --mount ./temp:/home/user/work
+unkernel --cpus 4 --data my-data.img --mount ./temp:/home/user/work
+unkernel --cpus 4 --data unkernel_data.img --mount ./unkernel_work:/home/user/work
 
 # The 
 # The distro images are not in the package. 
