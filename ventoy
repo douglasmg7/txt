@@ -1,0 +1,26 @@
+# ventoy
+
+# Ventoy installs a small bootloader to the USB stick and creates a large data partition. Instead of writing one ISO image directly to the stick, I just copy ISO files to this partition.
+
+# When booting from the USB stick, Ventoy shows a menu with all ISO files found on it. I can keep a current Windows 11 ISO there, but also Arch, Gentoo installation media, Memtest86 or rescue images.
+
+# Install:
+paru -S ventoy-bin
+
+# Create ventoy on the selected drive:
+sudo ventoy -I /dev/sdX
+# Unplug and plug the pen-drive again.
+
+# Mount the newly created Ventoy partition:
+sudo mount /dev/sdx1 ~/mnt
+
+# Copy iso files:
+sudo cp ~/Downloads/Windows11_Client_x64_en-us_26300_9457.iso ~/mnt/
+sudo cp ~/Downloads/archlinux-2026.12.01-x86_64.iso ~/mnt/
+sync
+
+# Unmount the pen-drive:
+sudo umount ~/mnt/
+
+
+

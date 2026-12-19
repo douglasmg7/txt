@@ -214,3 +214,6 @@ echo $(compgen -c | fzf --color=bw --reverse --border)
 
 /zip files
 7zip    # Used by yazi.
+
+# fonts:
+ttf-jetbrains-mono-nerd

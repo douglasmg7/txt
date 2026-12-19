@@ -2,15 +2,37 @@
 
 # packages:
 niri
-fuzzel
-swaybg
-swaylock
-x waybar
+fuzzel      # Launcher
+swaybg      # Wallpaper
+swaylock    # Lock
+waybar      # Status bar
 x jet brains mono nerd
 x xwayland satellite
-x rofi
+rofi        # Launcher
 x grim - screen shot
-noctalia
+noctalia    # Desktop manager
+
+# hyprland packages:
+hyprland
+wofi    # Launcher
+rofi    # Launcher
+waybar  # Status bar
+hyprlock    # Lock
+hypridle    # Idle
+hyprpaper   # Wallpaper
+x xorg-xwayland   # XWayland support
+
+# Launch kitty:
+super-q
+
+# Exit hyprland:
+super-m
+
+# Config:
+.config/hypr/hyprland.conf
+
+
+
 
 # Important hotkeys:
 super-shift-/

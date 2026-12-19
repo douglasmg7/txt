@@ -29,3 +29,15 @@ paru --gendb
 
 # Build and install a PKGBUILD in the current directory:
 paru -Bi . 
+
+# Removes unneeded orphan dependencies
+# packages that were installed as dependencies for other software (including build-time dependencies from AUR packages) and are no longer required by anything on your system?
+paru -c
+
+# Remove a package:
+paru -R <package>       # Only the specified package, leaving its dependencies and config files behind.
+paru -Rs <package>      # The package and any dependencies that are no longer needed by other installed packages.
+paru -Rns <package>     # The package, its unneeded dependencies, and its system-wide configuration files (.pacsave backups are skipped).
+
+# List all installed AUR packages:
+paru -Qm
