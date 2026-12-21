@@ -1,27 +1,65 @@
-# niri installation
-
-# packages:
+# niri in use packages:
 niri
-fuzzel      # Launcher
-swaybg      # Wallpaper
-swaylock    # Lock
-waybar      # Status bar
-x jet brains mono nerd
-x xwayland satellite
-rofi        # Launcher
-x grim - screen shot
-noctalia    # Desktop manager
+fuzzel
+fuzzel
+swaybg
 
-# hyprland packages:
+# hyprland in use packages:
 hyprland
-wofi    # Launcher - using this
-rofi    # Launcher
-waybar  # Status bar - this one     
-hyprlock    # Lock
-hypridle    # Idle
-hyprpaper   # Wallpaper - this one
-x xorg-xwayland   # XWayland support
+waybar
+swaync
+wofi
+pcmanfm
+hyprshot
+hyprlock
 
+# ?
+x xwayland satellite
+
+# Compositor:
+hyprland
+niri
+
+# Desktop manager
+noctalia    
+
+# Status bar:
+waybar
+
+# Idle:
+hypridle    
+
+# Fonts:
+x jet brains mono nerd
+
+# Wallpaper
+hyprpaper
+
+# XWayland support:
+x xorg-xwayland   
+
+# File explorer:
+nutilus
+pcmanfm
+
+# Launcher:
+wofi    # wofi --show drun
+rofi
+fuzzel
+
+# Screen shot:
+grim
+hyprshot
+
+# Daemon notification:
+swaync    # Sway Notification  Center.
+
+# Notifiy:
+notify-send     # From gonme lib notify.
+
+# Lock screen:
+hyprlock
+swaylock
 
 # Start hyprland:
 start-hyprland
