@@ -1,0 +1,80 @@
+# niri installation
+
+# packages:
+niri
+fuzzel      # Launcher
+swaybg      # Wallpaper
+swaylock    # Lock
+waybar      # Status bar
+x jet brains mono nerd
+x xwayland satellite
+rofi        # Launcher
+x grim - screen shot
+noctalia    # Desktop manager
+
+# hyprland packages:
+hyprland
+wofi    # Launcher - using this
+rofi    # Launcher
+waybar  # Status bar - this one     
+hyprlock    # Lock
+hypridle    # Idle
+hyprpaper   # Wallpaper - this one
+x xorg-xwayland   # XWayland support
+
+
+# Start hyprland:
+start-hyprland
+hyprland
+
+# Launch kitty:
+super-q
+
+# Exit hyprland:
+super-m
+
+# Config:
+.config/hypr/hyprland.conf
+
+# Hyprland config app:
+hyprctl
+
+# List connected monitors:
+hyprctl monitors all
+
+# Welcome to hyprland:
+hyprland-welcome
+
+# Missing?
+Notification daemon
+XDG Desktop Portal
+Clipboard
+hyprlauncher
+
+# File manager:
+dolphin
+
+##### Shortcuts #####
+# Terminal:
+super-q
+
+# File manager:
+super-e
+
+# Close windows:
+super-c
+
+# Exit hyprland:
+super-m
+
+# Toggle floating:
+super-v
+
+# Workspaces 1-9:
+super-[1-9]
+
+# Move windows to workspace 1-9:
+super-shift-[1-9]
+
+# Move focus around:
+super-arrow

@@ -12,6 +12,10 @@ cd foo**<tab>
 
 # show preview
 fzf --preview 'bat --color=always {}'
+fzf --preview='cat {}'
+
+# Open the preview file:
+v $(fzf --preview='cat {}')
 
 # Can select multiple processes with <TAB> or <Shift-TAB> keys
 kill -9 **<TAB>

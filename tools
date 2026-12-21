@@ -217,3 +217,7 @@ echo $(compgen -c | fzf --color=bw --reverse --border)
 
 # fonts:
 ttf-jetbrains-mono-nerd
+
+# fun
+cmatrix
+cool-retro-term
