@@ -1,8 +1,15 @@
-# look for usb-drive to format
-df
+# Look for usb-drive to format:
+lsblk
 
-# unmount drive
-umount /dev/sdc1
+# Unmount the drive if mounted:
+umount /dev/sdX1
 
-# format drive to fat32
-mkfs.vfat -n 'DMG-16G' -I /dev/sdc1
+# Create partitions:
+sudo cfdisk
+
+sudo mkfs.ntfs -f -L "USB" /dev/sdX1
+
+# For max compatibility but 4 GB file limit.
+# Format drive to fat32:
+sudo mkfs.vfat -n 'DMG-16G' -I /dev/sdc1
+
