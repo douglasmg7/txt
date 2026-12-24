@@ -12,6 +12,7 @@ wofi
 pcmanfm
 hyprshot
 hyprlock
+hypridle
 
 # ?
 x xwayland satellite
@@ -53,6 +54,9 @@ hyprshot
 
 # Daemon notification:
 swaync    # Sway Notification  Center.
+mako
+dunst
+lxqt-notificationd
 
 # Notifiy:
 notify-send     # From gonme lib notify.

@@ -221,3 +221,6 @@ ttf-jetbrains-mono-nerd
 # fun
 cmatrix
 cool-retro-term
+
+# Symlink
+stow

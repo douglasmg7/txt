@@ -1,0 +1,14 @@
+# stow - manage farms of symbolic links
+
+# Map everything inside asus/ to ~/
+stow asus/
+
+# Map symbolic links to home from current position:
+stow -t ~ .
+stow -t ~ asus/
+
+# Remove symbolic links:
+stow -D asus/
+
+# If create more rules than the standard rules, create a ignore file:
+.stow-local-ignore

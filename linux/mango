@@ -1,0 +1,26 @@
+# Not Installed:
+meson
+ninja
+wmenu
+
+# Installed:
+mangowm
+ttf-jetbrains-mono-nerd
+glibc
+grim
+slurp
+swaybg
+foot
+wl-clipboard
+
+# Run:
+mango
+
+# Config:
+.config/mango/config.conf
+
+
+####### shortcuts ########
+
+# Terminal
+alt-enter
