@@ -20,3 +20,12 @@ ps -eo pid,cmd,%mem,%cpu
 
 # First, find the PID of the unresponsive process or application.
 ps -A | grep -i stress
+
+# Get parent pid:
+ps  -o ppid= -p 305198
+
+# Get parent pid of current process:
+ps  -o ppid= -p "$$"
+
+# Get parent of parent of currente process:
+ps  -o ppid= -p "$PPID"

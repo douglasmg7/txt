@@ -7,11 +7,13 @@ wmenu
 mangowm
 ttf-jetbrains-mono-nerd
 glibc
-grim
-slurp
+grim    # Capture the screen or a region to a file
+slurp   # Interactively select a region for grim
+satty   # Annotate screenshots before saving
 swaybg
 foot
-wl-clipboard
+wl-clipboard (wl-copy)  # Copy screenshots directly to the clipboard
+wayfreeze   # AUR
 
 # Run:
 mango
@@ -24,3 +26,18 @@ mango
 
 # Terminal
 alt-enter
+
+"SUPER+r" = "reload_config"
+
+# menu and terminal
+"Alt+space" = "spawn,rofi -show drun"
+"Alt+Return" = "spawn,foot"
+
+# exit
+"SUPER+m" = "quit"
+"ALT+q" = "killclient,"
+
+# workspace overview
+"SUPER+Tab" = "toggleworkspaceoverview,all"
+"ALT+Tab" = "overcircle,next"
+

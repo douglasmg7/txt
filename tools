@@ -224,3 +224,13 @@ cool-retro-term
 
 # Symlink
 stow
+
+# config
+brightnessctl
+
+# screen shots
+grim    # Capture the screen or a region to a file.
+slurp   # Interactively select a region for grim.
+wl-copy # Copy screenshots directly to the clipboard - install wl-clipboard.
+satty	# Annotate screenshots before saving.
+wayfreeze	Freeze the screen before capture

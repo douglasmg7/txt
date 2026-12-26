@@ -39,8 +39,15 @@ pacman -Qe
 pacman -Qi   
 
 # Search for packages that own the specified file(s).
-pacman -o ssh
-pacman -owns ssh
+pacman -Qo ssh
+
+# For uninstalled packages in repositories (-F)
+# To find which package provides a missing file or command, search the remote file database using -F (files):
+# Sync the files database first (requires root):
+sudo pacman -Fy
+# Search by exact filename or full path:
+pacman -F filename
+
 
 # pacman stores its downloaded packages in /var/cache/pacman/pkg/ and does not remove the old or uninstalled versions automatically, therefore it is necessary to deliberately clean up that folder periodically to prevent such folder to grow indefinitely in size
 # clean the package cache.

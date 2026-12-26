@@ -1,0 +1,20 @@
+# brightnessctl
+#
+# Install:
+sudo pacman -S brightnessctl
+
+# Get current brightness:
+brightnessctl i               
+brightnessctl g               
+
+# List available backlight devices:
+brightnessctl -l               
+
+# Set brightness to 50%:
+brightnessctl s 50%          
+
+# Increase by 5%i
+brightnessctl s +5%          
+
+# Decrease by 5%:
+brightnessctl s 5%-          
