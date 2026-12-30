@@ -5,68 +5,76 @@
 ############################### 
 
 # Create new window:
-prefix, c 
+prefix + c 
 
 # Detach current client:
-prefix, d 
+prefix + d 
 
 # Move to previously selected window:
-prefix, l 
+prefix + l 
 
 # Move to the next window:
-prefix, n 
+prefix + n 
 
 # Move to the previous window:
-prefix, p 
+prefix + p 
 
 # Kill the currrent window:
-prefix, & 
+prefix + & 
 
 # Rename the current window:
-prefix, , 
+prefix +  + 
+
+# Move the current window:
+prefix + .
 
 # Split vertical:
-prefix, % 
+prefix + % 
 
 # Split horizontal:
-prefix, " 
+prefix + " 
 
 # Show pane numbers (used to switch between panes):
-prefix, q 
+prefix + q 
 
 # Switch to the next pane:
-prefix, o
+prefix + o
+
+# Switch to the previous pane:
+prefix + ;
 
 # List all keybindings:
-prefix, ? 
+prefix + ? 
 
 # List all windows - window numbers:
-prefix, w 
+prefix + w 
 # Quit:
 q
 
 # Resize panes:
-prefix, ctr-arrow
+prefix + ctr-arrow
 
 # Move to other pane:
-prefix, arrow key
+prefix + arrow key
 
 # Go to specific window:
-prefix, 2
+prefix + 2
   
 # Detached from session:
-prefix, d
+prefix + d
 
 # Scroll mode:
-prefix, b [ 
+prefix + b [ 
 # Quit:
 q
 
 # Full screen a pane:
-prefix, z
+prefix + z
 
-# close pane:
-ctrl-d
+# Kill current pane:
+ctrl + d
+prefix + x
+
 
   
 ############################### 
@@ -77,6 +85,7 @@ ctrl-d
 tmux ls
 
 # Attach to session 0:
+tmux a -t 0
 tmux attach -t 0
 
 # Create a new session with the name database:
@@ -84,6 +93,12 @@ tmux new -s database
 
 # Rename existing session:
 tmux rename-session -t 0 database
+
+# Kill current or last used session:
+tmux kill-session 
+
+# Kill specific session:
+tmux kill-session -t 0
 
 
 ############################### 
@@ -113,7 +128,7 @@ prefix + U  # Uppercase u.
 # Uninstalling plugins.
 # Comment plugin in ~/.tmux.conf:
 # Remove commneted plugin:
-prefix, alt-u   # Lowercase u.
+prefix + alt-u   # Lowercase u.
 # All plugins are automatically installed in ~/.tmux/plugins/ so alternatively you remove it after uninstall.
 
 # Installs new plugins automatically downloading them from GitHub or any other git repository:
@@ -121,4 +136,4 @@ Refreshes TMUX environment
 prefix + U
 
 # Updates installed plugins:
-prefix, alt-u
+prefix + alt-u
