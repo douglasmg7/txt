@@ -1,0 +1,9 @@
+# D-Bus is a Linux inter-process communication (IPC) and message-bus system that lets applications and OS services talk to each other over local sockets.
+
+# Inspect buses, list services, introspect objects, and call methods (part of systemd).
+busctl
+
+# Send calls or watch live traffic (--system / --session).
+gdbus
+dbus-send
+dbus-monitor
