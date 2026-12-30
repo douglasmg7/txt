@@ -2,6 +2,7 @@
 meson
 ninja
 wmenu
+wayfreeze   # AUR
 
 # Installed:
 mangowm
@@ -13,7 +14,8 @@ satty   # Annotate screenshots before saving
 swaybg
 foot
 wl-clipboard (wl-copy)  # Copy screenshots directly to the clipboard
-wayfreeze   # AUR
+mako    # Notification daemon
+wlsunset    # Gamma Control / Night Light	
 
 # Run:
 mango
@@ -21,23 +23,25 @@ mango
 # Config:
 .config/mango/config.conf
 
+# Test notifiy daemon:
+notify-send "title" "content"
+
+# Get appid clients:
+mmsg get all-clients | jq .clients[].appid
+
 
 ####### shortcuts ########
 
-# Terminal
-alt-enter
+alt + return    # Terminal - defaults to foot.
+alt + space	    # Launcher - defaults to fuzzel.
+alt + q	        # Close active window - Kill.
 
-"SUPER+r" = "reload_config"
+super + r       # Reload mango config.
+super + m	    # Quit mangowm.
+super + f	    # Toggle Fullscreen.
 
-# menu and terminal
-"Alt+space" = "spawn,rofi -show drun"
-"Alt+Return" = "spawn,foot"
-
-# exit
-"SUPER+m" = "quit"
-"ALT+q" = "killclient,"
-
-# workspace overview
-"SUPER+Tab" = "toggleworkspaceoverview,all"
-"ALT+Tab" = "overcircle,next"
-
+alt + arrow keys	# Move focus (Left, Right, Up, Down)
+ctrl + 1-9	    # Switch to Tag 1-9.
+alt + 1-9	    # Move window to Tag 1-9.
+alt + tab       # Switch to the last window.
+super + tab     # Toggle workspace view - all.
