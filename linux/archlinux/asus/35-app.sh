@@ -37,7 +37,11 @@ sudo pacman -S alsa-utils --noconfirm
 
 # Sound server.
 printf "\nInstalling sound server..."
-sudo pacman -S pulseaudio pulseaudio-alsa --noconfirm
+sudo pacman -S pipewire pipewire-audio  pipewire-pulse  wireplumber  xdg-desktop-portal
+# sudo pacman -S pulseaudio pulseaudio-alsa --noconfirm
+#
+printf "\nInstalling wiremix interface (cli)..."
+sudo pacman -S wiremix --noconfirm
 
 printf "\nInstalling pulse audio interface (cli)..."
 sudo pacman -S pamixer --noconfirm

@@ -98,9 +98,8 @@ sudo pacman -S yazi --noconfirm
 
 # printf "\nInstalling hd memory analyzer..."
 # sudo pacman -S ncdu --noconfirm
-
-# printf "\nInstalling bluetoooth...\n..."
-# sudo pacman -S bluez bluez-utils pulseaudio-bluetooth --noconfirm
+printf "\nInstalling bluetoooth...\n..."
+sudo pacman -S bluez bluez-utils --noconfirm
 # printf "\nStarting/Enabling bluetooth service...\n"
 # sudo systemctl start bluetooth.service
 # sudo systemctl enable bluetooth.service
