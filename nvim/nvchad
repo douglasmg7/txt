@@ -49,10 +49,10 @@ onedark
 # Exit
 <C-x> :q
 
-# Terminal toggle
-<A-i>
-<A-h>
-<A-v>
+# Terminal toggle:
+alt + i     # Center.
+alt + h     # Horizontal.
+alt + v     # Vertical.
 
 # Move editor to terminal
 <C-j>
