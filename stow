@@ -3,9 +3,11 @@
 # Map everything inside asus/ to ~/
 stow asus/
 
-# Map symbolic links to home from current position:
+# Map symbolic links from current position to -t target:
 stow -t ~ .
-stow -t ~ asus/
+
+# -n simulate, -v verbose, nothing is made:
+stow -nvt ~ .
 
 # Remove symbolic links:
 stow -D asus/
