@@ -33,3 +33,6 @@ ps  -o ppid= -p "$PPID"
 # Show parents of the selected process:
 pstree -s $$
 pstree -sp $$   # Show pid too.
+
+# Get all pid from:
+pidof btop
