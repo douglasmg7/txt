@@ -29,19 +29,5 @@ notify-send "title" "content"
 # Get appid clients:
 mmsg get all-clients | jq .clients[].appid
 
-
-####### shortcuts ########
-
-alt + return    # Terminal - defaults to foot.
-alt + space	    # Launcher - defaults to fuzzel.
-alt + q	        # Close active window - Kill.
-
-super + r       # Reload mango config.
-super + m	    # Quit mangowm.
-super + f	    # Toggle Fullscreen.
-
-alt + arrow keys	# Move focus (Left, Right, Up, Down)
-ctrl + 1-9	    # Switch to Tag 1-9.
-alt + 1-9	    # Move window to Tag 1-9.
-alt + tab       # Switch to the last window.
-super + tab     # Toggle workspace view - all.
+# Get all monitors:
+mmsg get all-monitors | jq
